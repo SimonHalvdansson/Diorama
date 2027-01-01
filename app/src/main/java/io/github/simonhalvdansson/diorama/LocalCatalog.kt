@@ -31,11 +31,17 @@ internal class LocalCatalog(private val context: Context) {
         }.groupBy { it.relative.split('/')[1] }
     }
 
-    fun location(place: String) = entries[place]?.location ?: city(place).location
-    fun delivery(place: String) = city(place).state.value
-    fun fetch(place: String) = city(place).start()
-    fun cancel(place: String) = city(place).cancel()
-    private fun city(place: String) = entries.computeIfAbsent(place) { City(it, files.getValue(it)) }
+    fun location(place: String) = city(place)?.location ?: throw IOException("Unavailable scene: $place")
+    fun delivery(place: String) = city(place)?.state?.value
+        ?: Delivery.Offered(problem = com.google.android.play.core.assetpacks.model.AssetPackErrorCode.PACK_UNAVAILABLE)
+    fun size(place: String) = city(place)?.bytes ?: 0L
+    fun remove(place: String) = city(place)?.remove()
+    fun fetch(place: String) = city(place)?.start()
+    fun cancel(place: String) = city(place)?.cancel()
+    private fun city(place: String): City? {
+        val parts = files[place] ?: return null
+        return entries.computeIfAbsent(place) { City(it, parts) }
+    }
 
     private inner class City(val id: String, val parts: List<Picture>) {
         val bytes = parts.sumOf { it.length }
@@ -44,6 +50,16 @@ internal class LocalCatalog(private val context: Context) {
         val location = File(root, "$id-$digest")
         val state = mutableStateOf<Delivery>(if (location.isDirectory) Delivery.Here else Delivery.Offered(bytes))
         private var job: Job? = null
+
+        @Synchronized fun remove() {
+            if (state.value != Delivery.Here) return
+            // Rename before allowing another fetch. A slow deletion cannot race
+            // with the next download or remove its newly installed directory.
+            val old = File(root, ".removed-" + UUID.randomUUID())
+            if (!location.renameTo(old)) return
+            state.value = Delivery.Offered(bytes)
+            scope.launch { old.deleteRecursively() }
+        }
 
         @Synchronized fun cancel() {
             job?.cancel()

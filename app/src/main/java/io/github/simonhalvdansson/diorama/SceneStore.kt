@@ -30,7 +30,7 @@ sealed interface Delivery {
     /** On the phone, as part of the app or in a downloaded pack. */
     data object Here : Delivery
 
-    /** Google Play has it. [problem] is what stopped the last attempt. */
+    /** Available for download. [problem] is what stopped the last attempt. */
     data class Offered(override val bytes: Long = 0, val problem: Int? = null) : Delivery
 
     /** On its way. [held] means that Play waits for Wi-Fi or for the user's consent. */
@@ -59,7 +59,7 @@ fun deliveryProblem(code: Int) = when (code) {
 }
 
 /**
- * Finds a scene's files in the app or in a pack from Google Play, and fetches packs on request.
+ * Finds a scene's files in the app or in local downloads or in a pack from Google Play.
  *
  * The renderer threads read files through the same instance that the gallery watches, so a pack that has
  * just arrived or been removed is seen by both at once.
@@ -110,11 +110,12 @@ class SceneStore private constructor(private val context: Context) {
 
     /** The other scenes that arrive and leave together with this one. */
     fun companions(scene: Scene): List<Scene> =
-        packs[packOf[scene.folder]].orEmpty().mapNotNull(scenes::get).filter { it != scene }
+        if (direct) emptyList() else packs[packOf[scene.folder]].orEmpty().mapNotNull(scenes::get).filter { it != scene }
 
     /** Downloaded, and none of the pack's scenes is on the dashboard. */
     fun removable(scene: Scene): Boolean {
         val pack = packOf[scene.folder] ?: return false
+        if (direct) return !inApp(pack) && has(scene) && AppearancePreferences.scene(prefs) != scene
         return cell(pack).value == Delivery.Here && folders.containsKey(pack) &&
             AppearancePreferences.scene(prefs).folder !in packs.getValue(pack)
     }
@@ -122,6 +123,7 @@ class SceneStore private constructor(private val context: Context) {
     /** Bytes of a downloaded pack on the phone. */
     fun size(scene: Scene): Long {
         val pack = packOf[scene.folder] ?: return 0
+        if (!inApp(pack)) local?.let { return it.size(scene.folder) }
         return folders[pack]?.walk()?.filter { it.isFile }?.sumOf { it.length() } ?: 0
     }
 
@@ -193,6 +195,7 @@ class SceneStore private constructor(private val context: Context) {
     fun remove(scene: Scene) {
         val pack = packOf[scene.folder] ?: return
         if (!removable(scene)) return
+        local?.let { it.remove(scene.folder); return }
         remember(pack, false)
         cell(pack).value = Delivery.Offered()
         folders.remove(pack)

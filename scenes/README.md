@@ -1,9 +1,10 @@
 # City packs
 
-Diorama has 347 scenes, 2.4 GB in all. A bundle may hold 500 MB in the app itself, so most cities are optional: the app ships a small preview of them, and Google Play delivers the pictures and 3D models when the user asks for a city (Play Asset Delivery, on demand).
+Diorama has 355 scenes, 2.4 GB in all. A bundle may hold 500 MB in the app itself, so most cities are optional: the app ships a small preview of them, and Google Play delivers the pictures and 3D models when the user asks for a city (Play Asset Delivery, on demand).
 
 * **In the app:** the 8 houses, the 13 energy scenes and 8 cities (Stockholm, Oslo, Copenhagen, Amsterdam, Paris, London, Berlin, Helsinki).
-* **From Google Play:** the other 318 cities in 92 packs. A pack holds 1 to 5 neighbouring cities and is 7 to 34 MB large.
+* **From Google Play:** the other 318 cities in 92 packs. A city pack holds 1 to 5 neighbouring cities and is 7 to 34 MB large. Elsewhere adds the [Games](../docs/scenes/games.md) pack for eight original settings.
+* Debug and sideload APKs can download individual scenes from the pinned GitHub commit after confirmation. The shared `android.catalog.gradle` generates a file manifest with lengths and SHA-256 hashes. The Play release omits the manifest. Set `-PdirectScenes=false` for local Play tests. Exclude packs in a client with `dioramaExcludedPacks` in gradle.properties.
 
 [`app/src/main/assets/scene_packs.txt`](../app/src/main/assets/scene_packs.txt) is the only list. `android.settings.gradle` makes a module of every line, the app looks up there where a scene lives, and so do all Python tools through [`tools/scene_paths.py`](../tools/scene_paths.py). A scene that is not listed is part of the app.
 
@@ -57,7 +58,7 @@ Run these application commands from a consumer checkout such as [Flux](https://g
 ```sh
 ./gradlew :app:bundleRelease                     # the bundle for Google Play, with all packs
 ./gradlew :app:bundleDebug -Ppacks=dk_aarhus     # quick: a bundle with one pack
-./gradlew :app:assembleDebug                     # an APK without packs: optional cities only show their preview
+./gradlew :app:assembleDebug                     # an APK with previews and individual GitHub downloads
 ./gradlew :app:assembleDebug -Pscenes=dk_aarhus,no_bergen   # an APK with the cities of these packs inside
 ./gradlew :app:assembleDebug -Pscenes=all        # everything in one APK, 2.4 GB
 ```

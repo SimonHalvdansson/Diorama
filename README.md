@@ -1,6 +1,6 @@
 # Diorama
 
-A library of illustrated, animated landscapes for Android. The initial collection contains 347 places, from an Alpine house to the ports of the Baltic. [Flux](https://github.com/SimonHalvdansson/Flux) and [Elsewhere](https://github.com/SimonHalvdansson/Elsewhere) consume the same library.
+A library of illustrated, animated landscapes for Android. Browse 355 dioramas, from an Alpine house to the ports of the Baltic. The eight [game-inspired scenes](docs/scenes/games.md) are available in Elsewhere. [Flux](https://github.com/SimonHalvdansson/Flux) and [Elsewhere](https://github.com/SimonHalvdansson/Elsewhere) consume the same library.
 
 <p><img src="viewer/thumbnails/alpine.webp" width="24%" alt="Alpine house"> <img src="viewer/thumbnails/amsterdam.webp" width="24%" alt="Amsterdam"> <img src="viewer/thumbnails/oulu.webp" width="24%" alt="Oulu"> <img src="viewer/thumbnails/offshore.webp" width="24%" alt="Offshore turbines"></p>
 

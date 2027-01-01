@@ -1,6 +1,6 @@
 # Scenes: where things stand and how to go on
 
-Diorama contains 347 landscapes, including 326 cities, 13 energy scenes and 8 houses. A Blender script draws each of them, Cycles lights it at five times of the day, and the app shows it as a painting or as a 3D model. Start here to change a scene, add one or repair one. See the [1 January 2027 review of 154 scenes](log.md#154-scenes-revisited) for the latest changes and measured sizes.
+Diorama contains 355 landscapes, including 326 cities, 13 energy scenes, 8 houses and 8 [game-inspired dioramas](games.md). A Blender script draws each of them, Cycles lights it at five times of the day, and the app shows it as a painting or as a 3D model. Start here to change a scene, add one or repair one. See the [1 January 2027 review of 154 scenes](log.md#154-scenes-revisited) for the latest changes and measured sizes.
 
 [What to read](#what-to-read) · [Open work](#open-work) · [Change a scene](#change-a-scene) · [Add a city](#add-a-city) · [Rules](#rules-that-are-easy-to-break) · [Known flaws](#known-flaws) · [Missing cities](#cities-that-are-not-in-the-app) · [Facts](#how-reliable-the-facts-are) · [Checks](#checks) · [Working files](#working-files)
 

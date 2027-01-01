@@ -32,6 +32,7 @@
 {"id":"city","intent":"Follow the cyclist around the bend to the florist."}
 {"id":"cluj","intent":"Carry the paper lights along the Someș."}
 {"id":"coal","intent":"Bring a loaded barge past the powerhouse at river level."}
+{"id":"coldvault","intent":"A cryostat suspended in an enclosed shaft with its own lighting.","changes":"First Games release with both cameras, five lights and offline previews.","weakness":"Day and night are intentionally close indoors. The model darkens the outer light panels."}
 {"id":"constanta","intent":"Set Mircea against clear water with a readable wake."}
 {"id":"copenhagen","intent":"Carry the Lucia lights down the centre of Nyhavn."}
 {"id":"coruna","intent":"Carry the sea breeze from the compass rose into the open sky."}
@@ -40,9 +41,11 @@
 {"id":"dusseldorf","intent":"Let the fair on the opposite bank read through the bridge span."}
 {"id":"eindhoven","intent":"Echo the geometry of the Evoluon in the light display."}
 {"id":"elche","intent":"Bring the Palm Sunday procession out of the orchard.","weakness":"The glazed dome catches a different highlight in the model. Its ribs are intact."}
+{"id":"emberport","intent":"A fan and loading cranes at the throat of a volcanic canyon.","changes":"First Games release with both cameras, five lights and offline previews.","weakness":"Amber rail panels are brighter in the live model."}
 {"id":"erfurt","intent":"Link the bridge to the festival in the Wenigemarkt and show the six arches at night."}
 {"id":"espoo","intent":"Give the auditorium steps a sense of student life."}
 {"id":"feira","intent":"Frame the tournament with the castle walls."}
+{"id":"fenlight","intent":"A flooded walkway, lime installations and umbrella foliage at two scales.","changes":"First Games release with both cameras, five lights and offline previews.","weakness":"Daytime water beneath the trees is darker in the mesh than in the painting."}
 {"id":"gaia","intent":"Follow the São João lights from the quay to the bridge."}
 {"id":"gas","intent":"Use headlights to describe the scale and curve of the service road."}
 {"id":"gdansk","intent":"Cross the Motława with a ferry matched to the quay and waterline."}
@@ -96,6 +99,7 @@
 {"id":"nuclear","intent":"Use the inlet, landing and skiff to establish the scale of the towers."}
 {"id":"offshore","intent":"Bring a working turbine and service boat into the near water.","weakness":"The rotor animation is separate from the packed model.","next":"Check blade clearance after camera edits."}
 {"id":"oil","intent":"Tie the crew boat and wake to the near headland."}
+{"id":"orchidline","intent":"A ribbon of luminous pink through a transit canyon.","changes":"First Games release with both cameras, five lights and offline previews.","weakness":"Tiny 73 px edge discrepancy near (0.428, 0.312) in the tall screen comparison."}
 {"id":"oslo","intent":"Balance the swimmers with warm light inside the sauna.","weakness":"Two very small roof joins remain in the enlarged view."}
 {"id":"ostrava","intent":"Let the fairground wheel echo the industrial structures.","weakness":"A few pixels behind the high gantry expose the distant bank on the last tab. The largest spot is 6 × 3 px at 1300 px."}
 {"id":"oulu","intent":"Imagine a shoal of lanterns swimming above the cycle lane for a summer night market.","weakness":"The cycle lane is continuous. Three isolated pixels remain near a lamp on the far tab at full tilt."}
@@ -109,9 +113,11 @@
 {"id":"polder","intent":"Follow the ducklings along the edge of the irises."}
 {"id":"porto","intent":"Let the racing rabelo stand out against Ribeira."}
 {"id":"prato","intent":"Let the mill announce the textile museum in both views, especially at dusk."}
+{"id":"prismbay","intent":"Pair of faceted towers balanced over the bay.","changes":"First Games release with both cameras, five lights and offline previews.","weakness":"Watch the rim of the glass against the sky at dusk."}
 {"id":"radom","intent":"Keep all three mills and the cathedral in view together."}
 {"id":"ravenna","intent":"Establish the basilica forecourt with warm brick and bronze."}
 {"id":"reggioemilia","intent":"Make the steel ribs of Mediopadana legible after sunset."}
+{"id":"relay","intent":"White rooftop route, red lines across the vents and a skyline crane.","changes":"First Games release with both cameras, five lights and offline previews.","weakness":"Small tonal changes on roof details in the live mesh."}
 {"id":"rotterdam","intent":"Emphasise the scale of a freighter against the bridge."}
 {"id":"ruse","intent":"Stage a wedding convoy of vintage cars at the edge of Freedom Square.","weakness":"The cornice is closed. A nine-pixel fleck remains at the far building corner in a tilted landscape view."}
 {"id":"sabadell","intent":"Tie the water tower to the river valley below."}
@@ -120,9 +126,11 @@
 {"id":"seixal","intent":"Keep the two historic boats easy to tell apart at evening.","weakness":"The rebuilt road passes all 72 edge checks. A few pixels show through the far cobbles near the bench and kiosk at full tilt."}
 {"id":"seville","intent":"Trace the arc of the square across the canal."}
 {"id":"sintra","intent":"Keep the pond and swans sheltered between the trees.","weakness":"Water needs to agree in the catalog, masks and app."}
+{"id":"sluice","intent":"Follow the water through a stark service canal.","changes":"First Games release with both cameras, five lights and offline previews.","weakness":"Keep the red paths clear of the spillway in tall crops."}
 {"id":"sofia","intent":"Separate the tree line and foothills in early light."}
 {"id":"solar","intent":"Introduce pastoral scale between long rows of panels."}
 {"id":"solingen","intent":"Let a line of lit carriages reveal the scale of the bridge.","weakness":"Near-black timber joints show up in the automatic check. The beams and diagonal braces are present."}
+{"id":"sporefall","intent":"Let the red valley frame the bright receiver dish.","changes":"First Games release with both cameras, five lights and offline previews."}
 {"id":"starazagora","intent":"Light the soloist and the five aisles as one composition."}
 {"id":"stockholm","intent":"Separate a coloured spinnaker from the ferry traffic."}
 {"id":"strasbourg","intent":"Catch two crews passing, blades up, in the space between the bridges and the sightseeing boat."}

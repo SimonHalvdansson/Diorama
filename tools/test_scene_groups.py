@@ -24,6 +24,16 @@ class CollectionTest(unittest.TestCase):
             with self.subTest(subject=subject, name=name), self.assertRaises(ValueError):
                 groups.assign([dict(i) for i in self.items], [subject], name)
 
+    def test_fictional_city_rig_keeps_a_separate_gallery(self):
+        self.items.append({'id': 'example', 'collection': 'Cities', 'gallery': 'Games',
+                           'description': 'Dunes · Track $1'})
+        code, titles = groups.generate(self.items)
+        self.assertIn('Scene.EXAMPLE -> SceneGroup.Games', code)
+        self.assertIn(r'Scene.EXAMPLE -> "Dunes · Track \$1"', code)
+        self.assertIn('name="scenes_games">Games', titles)
+        with self.assertRaises(ValueError):
+            groups.assign(self.items, ['example'], 'Energy')
+
     def test_catalog_and_android_agree(self):
         items = json.loads(groups.CATALOG.read_text(encoding='utf8'))
         self.assertEqual(groups.generate(items), tuple(

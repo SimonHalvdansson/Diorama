@@ -13,6 +13,8 @@ python tools/scene_groups.py --check
 
 The first real command edits only the chosen rows in [catalog.json](../../viewer/catalog.json) and generates Android collection titles and grouping code. The two Android galleries and the studio read the resulting groups. The script keeps the scene order, IDs, preference keys, files and camera models intact. Reload the gallery and try both the new tab and global search. A grouping change alone needs no bake. Check the generated files into Git. Run `python tools/scene_groups.py` after manual catalog edits.
 
+For fictional scenes that share the city camera, use a separate gallery as described in [Games](games.md).
+
 Use title case with ASCII letters and spaces. Keep Houses, Energy and Cities populated. To remove a custom collection, reassign its last landscape. For example, move `wave` back to Energy and `beacon` back to Houses. Cities share a camera and texture convention, a motion mask and a city index. Moving them across that boundary requires a format change. Register new cities through the [city workflow](README.md#add-a-city) instead. Include the new centre and market in [scene-cities.csv](../../app/src/main/assets/globe/scene-cities.csv).
 
 ## A new non-city landscape

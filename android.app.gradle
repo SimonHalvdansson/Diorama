@@ -8,3 +8,8 @@ android {
     sourceSets.main.assets.srcDirs(inside.collect { project(":scenes:$it").file("src/main/assets") })
 }
 dependencies { implementation project(':diorama') }
+
+// Only named local build types can opt into a pinned, verified GitHub index.
+if (project.hasProperty('dioramaDirectBuilds') && providers.gradleProperty('directScenes').getOrElse('true') == 'true') {
+    apply from: new File(project(':diorama').projectDir.parentFile, 'android.catalog.gradle')
+}

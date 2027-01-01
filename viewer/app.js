@@ -7,7 +7,7 @@ const $ = id => document.getElementById(id);
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const catalog = await (await fetch('/catalog.json')).json();
 const collections = new Map();
-for (const {id,name,description,collection='Energy'} of catalog) {
+for (const {id,name,description,collection: format='Energy',gallery: collection=format} of catalog) {
     if (!collections.has(collection)) {
         const group = document.createElement('optgroup');
         group.label = collection;
@@ -55,7 +55,7 @@ function showCollection(name='Houses') {
 showCollection();
 const search = $('search');
 search.placeholder = 'Search all '+catalog.length+' landscapes';
-const normalize = s => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ł','l').replaceAll('ø','o');
+const normalize = s => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ł','l').replaceAll('ø','o').replace(/[’']/g,'');
 const searchable = [...collections.values()].flatMap(c=>c.tiles).map(tile=>[tile, normalize(
     [tile.hash.slice(1),tile.querySelector('h2').textContent,tile.querySelector('small').textContent].join(' ')
 )]);
@@ -217,7 +217,7 @@ async function openScene() {
         }
         return;
     }
-    if(!search.value.trim())showCollection(site.collection ?? 'Energy');
+    if(!search.value.trim())showCollection(site.gallery ?? site.collection ?? 'Energy');
     $('place').value=site.id;
     document.title=site.name+' · Diorama';
     $('guide').hidden=wide;

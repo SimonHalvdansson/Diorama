@@ -7,6 +7,7 @@ enum class SceneGroup(val title: Int, val label: String) {
     Houses(R.string.scenes_houses, "Houses"),
     Energy(R.string.scenes_energy, "Energy"),
     Cities(R.string.scenes_cities, "Cities"),
+    Games(R.string.scenes_games, "Games"),
 }
 
 val Scene.group: SceneGroup
@@ -19,5 +20,26 @@ val Scene.group: SceneGroup
         Scene.TUSCANY -> SceneGroup.Houses
         Scene.LOCH -> SceneGroup.Houses
         Scene.AZULEJO -> SceneGroup.Houses
+        Scene.RELAY -> SceneGroup.Games
+        Scene.SLUICE -> SceneGroup.Games
+        Scene.PRISMBAY -> SceneGroup.Games
+        Scene.ORCHIDLINE -> SceneGroup.Games
+        Scene.SPOREFALL -> SceneGroup.Games
+        Scene.FENLIGHT -> SceneGroup.Games
+        Scene.EMBERPORT -> SceneGroup.Games
+        Scene.COLDVAULT -> SceneGroup.Games
         else -> if (isCity) SceneGroup.Cities else SceneGroup.Energy
+    }
+
+val Scene.galleryNote: String?
+    get() = when (this) {
+        Scene.RELAY -> "Scarlet service run · Mirror’s Edge"
+        Scene.SLUICE -> "Maintenance canal · Mirror’s Edge"
+        Scene.PRISMBAY -> "Ocean district · Mirror’s Edge Catalyst"
+        Scene.ORCHIDLINE -> "Magnetic rail · Mirror’s Edge Catalyst"
+        Scene.SPOREFALL -> "Perimeter · Marathon"
+        Scene.FENLIGHT -> "Dire Marsh · Marathon"
+        Scene.EMBERPORT -> "Outpost · Marathon"
+        Scene.COLDVAULT -> "Cryo Archive · Marathon"
+        else -> null
     }

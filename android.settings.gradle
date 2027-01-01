@@ -8,7 +8,8 @@ def only = providers.gradleProperty('packs').orNull?.tokenize(', ') ?: names
 if (only - names) throw new GradleException("Unknown Diorama packs: ${only - names}")
 include ':scenes'
 project(':scenes').projectDir = new File(home, 'scenes')
-only.each { pack ->
+def excluded = providers.gradleProperty('dioramaExcludedPacks').orNull?.tokenize(', ') ?: []
+(only - excluded).each { pack ->
     include ":scenes:$pack"
     project(":scenes:$pack").projectDir = new File(home, "scenes/$pack")
     project(":scenes:$pack").buildFileName = '../pack.gradle'

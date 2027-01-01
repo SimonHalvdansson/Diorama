@@ -370,6 +370,11 @@
    "state": "live",
    "updated": 1798212224
   },
+  "coldvault": {
+   "note": "Cold Vault · Cryo Archive · Marathon",
+   "state": "live",
+   "updated": 1798809568
+  },
   "cologne": {
    "note": "New foreground: river steps full of people, a beer garden, an excursion ship, a barge and rowers; lower evening sun",
    "state": "live",
@@ -465,6 +470,11 @@
    "state": "live",
    "updated": 1798787453
   },
+  "emberport": {
+   "note": "Ember Port · Outpost · Marathon",
+   "state": "live",
+   "updated": 1798809567
+  },
   "enschede": {
    "note": "New city",
    "state": "live",
@@ -494,6 +504,11 @@
    "note": "The knights’ red and blue chevrons hang above the portcullis, with a pair of heralds sounding the start of the joust",
    "state": "live",
    "updated": 1798796486
+  },
+  "fenlight": {
+   "note": "Fenlight · Dire Marsh · Marathon",
+   "state": "live",
+   "updated": 1798809272
   },
   "ferrara": {
    "note": "New city",
@@ -1155,6 +1170,11 @@
    "state": "live",
    "updated": 1798187681
   },
+  "orchidline": {
+   "note": "Orchid Line · Magnetic rail · Mirror’s Edge Catalyst",
+   "state": "live",
+   "updated": 1798809219
+  },
   "orebro": {
    "note": "New city",
    "state": "live",
@@ -1290,6 +1310,11 @@
    "state": "live",
    "updated": 1798799715
   },
+  "prismbay": {
+   "note": "Prism Bay · Ocean district · Mirror’s Edge Catalyst",
+   "state": "live",
+   "updated": 1798809217
+  },
   "radom": {
    "note": "Openwork mill sails with sunlit shutters, an unobstructed view of the cathedral and the whole trio of mills in frame",
    "state": "live",
@@ -1319,6 +1344,11 @@
    "note": "New city",
    "state": "live",
    "updated": 1798183344
+  },
+  "relay": {
+   "note": "Relay Heights · Scarlet service run · Mirror’s Edge",
+   "state": "live",
+   "updated": 1798809212
   },
   "rennes": {
    "note": "New city",
@@ -1425,6 +1455,11 @@
    "state": "live",
    "updated": 1798767436
   },
+  "sluice": {
+   "note": "Floodgate Nine · Maintenance canal · Mirror’s Edge",
+   "state": "live",
+   "updated": 1798809215
+  },
   "sofia": {
    "note": "Early sun over Vitosha, tree-lined clearings above the city and a brighter gilded crown on the cathedral",
    "state": "live",
@@ -1449,6 +1484,11 @@
    "note": "New city",
    "state": "live",
    "updated": 1798212223
+  },
+  "sporefall": {
+   "note": "Sporefall · Perimeter · Marathon",
+   "state": "live",
+   "updated": 1798809222
   },
   "starazagora": {
    "note": "Set the soloist on a painted sun, lit the five aisles below crimson standards and picked out the raised seams of the blue-grey dome",

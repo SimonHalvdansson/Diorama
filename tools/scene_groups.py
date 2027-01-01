@@ -12,7 +12,7 @@ DEFAULTS = ('Houses', 'Energy', 'Cities')
 
 
 def group(item):
-    return item.get('collection', 'Energy')
+    return item.get('gallery', item.get('collection', 'Energy'))
 
 
 def generate(items):
@@ -44,6 +44,12 @@ def generate(items):
         if name not in ('Energy', 'Cities'):
             code.append('        Scene.'+item['id'].upper()+' -> SceneGroup.'+name.replace(' ', ''))
     code += ['        else -> if (isCity) SceneGroup.Cities else SceneGroup.Energy', '    }']
+    code += ['', 'val Scene.galleryNote: String?', '    get() = when (this) {']
+    for item in items:
+        if item.get('gallery') and item.get('description'):
+            note = json.dumps(item['description'], ensure_ascii=False).replace('$', r'\$')
+            code.append('        Scene.'+item['id'].upper()+' -> '+note)
+    code += ['        else -> null', '    }']
     return '\n'.join(code)+'\n', '\n'.join(titles)+'\n'
 
 
@@ -51,7 +57,7 @@ def assign(items, ids, title):
     selected = [item for item in items if item['id'] in ids]
     if len(selected) != len(set(ids)):
         raise ValueError('Unknown scene ID')
-    if title == 'Cities' or any(group(item) == 'Cities' for item in selected):
+    if title == 'Cities' or any(item.get('collection') == 'Cities' for item in selected):
         raise ValueError('Cities have their own camera format. Use register_scene.py for a city.')
     for item in selected:
         if title == 'Energy':

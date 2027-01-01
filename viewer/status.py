@@ -288,7 +288,7 @@ def snapshot():
             'id': key,
             'name': scene.get('name', key),
             'description': scene.get('description', ''),
-            'collection': scene.get('collection', 'Energy'),
+            'collection': scene.get('gallery', scene.get('collection', 'Energy')),
             'live': key in live,
             'state': state,
             'note': note,
