@@ -2248,36 +2248,36 @@ class SceneAssetsTest {
         landmark(Scene.SALERNO, 5.5f, 25.0f, 6.4f)
         // Relay Heights • Scarlet service run · Mirror’s Edge
         landmark(Scene.RELAY, -3.4f, 4f, 9f)
-        landmark(Scene.RELAY, 1.5f, 2.8f, 7f)
-        landmark(Scene.RELAY, 0f, -1f, 2f)
+        landmark(Scene.RELAY, 4.7f, -1.4f, 3.96f)
+        landmark(Scene.RELAY, 0f, -3.9f, 1.54f)
         // Floodgate Nine • Maintenance canal · Mirror’s Edge
-        landmark(Scene.SLUICE, -4f, 1f, 5f)
-        landmark(Scene.SLUICE, 4f, 1f, 5f)
-        landmark(Scene.SLUICE, 0f, 3f, 2f)
+        landmark(Scene.SLUICE, 0f, 16f, 10.32f)
+        landmark(Scene.SLUICE, 3f, 26f, 7.72f)
+        landmark(Scene.SLUICE, -4f, 12f, 2.73f)
         // Prism Bay • Ocean district · Mirror’s Edge Catalyst
-        landmark(Scene.PRISMBAY, -3f, 3f, 8f)
-        landmark(Scene.PRISMBAY, 3f, 4f, 6f)
-        landmark(Scene.PRISMBAY, 0f, 3.5f, 4.8f)
+        landmark(Scene.PRISMBAY, 0f, 24f, 11.14f)
+        landmark(Scene.PRISMBAY, -5.2f, 21f, 9f)
+        landmark(Scene.PRISMBAY, 5f, 20f, 8.6f)
         // Orchid Line • Magnetic rail · Mirror’s Edge Catalyst
-        landmark(Scene.ORCHIDLINE, 0f, 1f, 10f)
-        landmark(Scene.ORCHIDLINE, 4f, 1f, 5f)
-        landmark(Scene.ORCHIDLINE, -4f, 1f, 5f)
+        landmark(Scene.ORCHIDLINE, 6.5f, 5.72f, 11.18f)
+        landmark(Scene.ORCHIDLINE, 3.92f, -4.85f, 4.13f)
+        landmark(Scene.ORCHIDLINE, 1.14f, 23.65f, 8f)
         // Sporefall • Perimeter · Marathon
-        landmark(Scene.SPOREFALL, -1f, 1f, 7.45f)
-        landmark(Scene.SPOREFALL, -4f, 0f, 3f)
-        landmark(Scene.SPOREFALL, 4f, 0f, 3f)
+        landmark(Scene.SPOREFALL, -2.24f, 6.6f, 10.5f)
+        landmark(Scene.SPOREFALL, 0f, 0.1f, 5.37f)
+        landmark(Scene.SPOREFALL, 6.37f, 0.8f, 4.2f)
         // Fenlight • Dire Marsh · Marathon
-        landmark(Scene.FENLIGHT, -2f, 2f, 3f)
-        landmark(Scene.FENLIGHT, 2f, 3f, 4.9f)
-        landmark(Scene.FENLIGHT, 1f, 1f, 2f)
+        landmark(Scene.FENLIGHT, -5.37f, -3.62f, 4.36f)
+        landmark(Scene.FENLIGHT, 6.3f, -0.56f, 5.6f)
+        landmark(Scene.FENLIGHT, 3.2f, 2.1f, 6.4f)
         // Ember Port • Outpost · Marathon
-        landmark(Scene.EMBERPORT, 0f, 0f, 4.7f)
-        landmark(Scene.EMBERPORT, -3f, 3f, 7f)
-        landmark(Scene.EMBERPORT, 4f, 3f, 7f)
+        landmark(Scene.EMBERPORT, -3.31f, -1.3f, 7.8f)
+        landmark(Scene.EMBERPORT, 0f, 22f, 5.13f)
+        landmark(Scene.EMBERPORT, 8.14f, 5.71f, 3.12f)
         // Cold Vault • Cryo Archive · Marathon
-        landmark(Scene.COLDVAULT, 0f, 0f, 10f)
-        landmark(Scene.COLDVAULT, 5f, 5f, 6f)
-        landmark(Scene.COLDVAULT, -5f, 5f, 6f)
+        landmark(Scene.COLDVAULT, -3.66f, -10.6f, 9f)
+        landmark(Scene.COLDVAULT, 3.11f, -4.3f, 12f)
+        landmark(Scene.COLDVAULT, 5f, 19.89f, 13.78f)
         // Reservoir, spray apron, lighthouse finial and end of the landing.
         // The dam and upper lake are scaled around the waterline and
         // moved 9.6 m upstream together in scene_hydro.py.

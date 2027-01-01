@@ -89,7 +89,13 @@ class ModelRendererTest {
                     camera.project(ref.eyeX, ref.eyeD + ref.cosine * distance, ref.eyeZ - ref.sine * distance, p)
                     return Offset(p[0], p[1])
                 }
-                return point(camera.near * 4.5f) - point(camera.near * 8f)
+                // Keep the original probes at 72% and 128% of the orbit distance.
+                // With a short lens, sample at least 16 metres either side of
+                // the subject so the test still spans the street or chamber.
+                val depth = maxOf(camera.pivot * .28f, 16f)
+                val front = camera.pivot - depth
+                assertTrue("Probe must clear the near plane for $scene", front > camera.near)
+                return point(front) - point(camera.pivot + depth)
             }
             val id = scene.modelPath(wide)
             assertTrue(id, separation(-1f, Offset.Zero).getDistance() < .0002f)

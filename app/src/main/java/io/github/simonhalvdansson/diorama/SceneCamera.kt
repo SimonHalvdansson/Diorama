@@ -6,9 +6,13 @@ import java.io.InputStream
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
 
-// The near Old Town roofs meet the distant sky in one grid cell. Reduce
-// eye travel there to keep triangles upright during a tilt and a tab switch.
-val Scene.parallaxScale get() = if (this == Scene.EDINBURGH) .7f else 1f
+// At a steep depth change the lightweight grid can fold under full tilt
+// and tab travel. The 3D renderer has separate geometry at these edges.
+val Scene.parallaxScale get() = when (this) {
+    Scene.EDINBURGH -> .7f
+    Scene.FENLIGHT -> .78f
+    else -> 1f
+}
 
 /** The camera embedded in each FLX4 depth grid. Distances are in Blender metres. */
 class SceneCamera private constructor(data: ByteBuffer) {

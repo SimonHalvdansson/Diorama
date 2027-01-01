@@ -124,6 +124,9 @@ def group_objects(view):
             ob.hide_render = True
         else:
             groups[name].append(ob)
+    # A previous composition can leave a land mesh behind in this directory.
+    # During an overlapping bake the new view.json may not yet be available.
+    view.has_land = bool(groups.get('land'))
     return groups
 
 

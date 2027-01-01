@@ -26,7 +26,7 @@ def project(points):
 @unittest.skipIf(bpy is None, 'Requires Blender')
 class VisibilityTests(unittest.TestCase):
     def setUp(self):
-        self.view = SimpleNamespace(eye=np.array([0., -12., 0.]), pivot=12., focal=12.,
+        self.view = SimpleNamespace(has_land=True, eye=np.array([0., -12., 0.]), pivot=12., focal=12.,
                                     rotation=Matrix.Identity(4), project=project, city=True, near=2.,
                                     site='beacon', proof=False, extent=58, rise=58, resolution=44)
         self.stone = bpy.data.materials.new('Marble')
@@ -132,6 +132,11 @@ class VisibilityTests(unittest.TestCase):
             np.save(self.view.out/'land.npy', bank[[0, 1, 2, 0, 2, 3]])
             hidden = surface_charts.never_seen(np.array(corners, np.float32), np.ones(4, bool), self.view)
             np.testing.assert_array_equal(hidden, True)
+            # A subsequent design replaces the bank with architecture.
+            # Retaining the previous bake must not hide the new walls.
+            self.view.has_land = False
+            hidden = surface_charts.never_seen(np.array(corners, np.float32), np.ones(4, bool), self.view)
+            np.testing.assert_array_equal(hidden, [False, True, False, True])
 
     def test_distance_of_the_nearest_leaf_in_each_pixel(self):
         leaves = [self.panel([(-1., d, -1.), (1., d, -1.), (1., d, 1.), (-1., d, 1.)]) for d in (6., 3.)]

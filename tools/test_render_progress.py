@@ -157,6 +157,14 @@ class StudioTests(unittest.TestCase):
         self.assertFalse(result['queue']['activity'])
         self.assertTrue(next(s for s in result['scenes'] if s['id']=='bergen')['result']['ok'])
 
+    def test_interrupted_encoder_has_no_duration(self):
+        with patch.object(status, 'render_queue', return_value=({'encoding': ['gdansk']}, False)):
+            snapshot = status.snapshot()
+        scene = next(s for s in snapshot['scenes'] if s['id'] == 'gdansk')
+        self.assertEqual(scene['state'], 'failed')
+        self.assertIn('encoded', scene['result']['problem'])
+        self.assertNotIn('minutes', scene['result'])
+
     def test_normal_worker_priority_and_atomic_failure(self):
         with scene_queue.state() as state:
             state.update(pending=['lund'], paused=True)

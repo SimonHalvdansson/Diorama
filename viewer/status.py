@@ -299,7 +299,8 @@ def snapshot():
             'published': publication,
             'starts': starts.get(key),
             'result': result and {name: result.get(name) for name in ('ok', 'finished', 'minutes', 'problem')
-                                  if name != 'minutes' or result['finished']-result['started'] < ASLEEP},
+                                  if name != 'minutes' or ('finished' in result and
+                                                       result['finished']-result['started'] < ASLEEP)},
             **{name: place.get(name) for name in ('country', 'area', 'population', 'rank')},
         })
 

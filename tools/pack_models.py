@@ -968,7 +968,8 @@ class Pack:
     def look_around(self, face, is_quad, fixed):
         """Find out what the houses and the ground of a city hide from every camera."""
         solid = np.concatenate((face[fixed][:,:3], face[fixed & is_quad][:,[0,2,3]]))
-        ground = [np.load(f)[:,:3].reshape(-1,3,3) for f in (self.source/'land.npy',) if f.is_file()]
+        ground = [np.load(f)[:,:3].reshape(-1,3,3) for f in (self.source/'land.npy',)
+                  if 'land' in self.view['layers'] and f.is_file()]
         triangles = np.concatenate([solid,*ground]).astype(np.float32)
         self.sight = sightlines.Sightlines(self.view, triangles)
         self.houses = self.sight.painting(triangles, self.res)
@@ -1001,7 +1002,7 @@ class Pack:
         if self.view['site'] in SKIES and not self.proof:
             fixed = flags[:,0] == 0
             ground = [np.load(f)[:,:3].reshape(-1,3,3) for name in ('land','paving','water')
-                      if (f := self.source/(name+'.npy')).is_file()]
+                      if name in self.view['layers'] and (f := self.source/(name+'.npy')).is_file()]
             push = sightlines.stacked(face, is_quad, self.view, fixed | (flags[:,0] == layers.GLAZING),
                                       np.concatenate(ground) if ground else face[:0,:3])
             print('Pushed back', int((push > 0).sum()), 'faces that rounding could bring forward', flush=True)

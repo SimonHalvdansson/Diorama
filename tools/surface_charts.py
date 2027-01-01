@@ -166,7 +166,7 @@ def never_seen(face, quad, view):
     corners = np.concatenate((face[:,:3], face[quad][:,[0,2,3]])).astype(np.float32)
     # The pass of the ground comes before the walls and leaves its mesh.
     ground = view.out/'land.npy'
-    ground = np.load(ground)[:,:3].reshape(-1,3,3) if ground.is_file() else corners[:0]
+    ground = np.load(ground)[:,:3].reshape(-1,3,3) if view.has_land and ground.is_file() else corners[:0]
     sight = sightlines.Sightlines(view.metadata(), np.concatenate((corners, ground)).astype(np.float32))
     low, high = sightlines.seen_boxes(sight, corners, np.zeros((len(corners),3,2), np.float32), index, len(face))
     return low[:,0] > high[:,0]
