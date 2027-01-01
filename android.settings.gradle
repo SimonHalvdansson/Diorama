@@ -1,0 +1,15 @@
+// Applied from the consumer's settings after resolving its Diorama revision.
+def home = settings.ext.dioramaHome
+include ':diorama'
+project(':diorama').projectDir = new File(home, 'app')
+def table = new File(home, 'app/src/main/assets/scene_packs.txt')
+def names = table.readLines('UTF-8')*.trim().findAll { it && !it.startsWith('#') }.collect { it.split(/\s+/)[0] }
+def only = providers.gradleProperty('packs').orNull?.tokenize(', ') ?: names
+if (only - names) throw new GradleException("Unknown Diorama packs: ${only - names}")
+include ':scenes'
+project(':scenes').projectDir = new File(home, 'scenes')
+only.each { pack ->
+    include ":scenes:$pack"
+    project(":scenes:$pack").projectDir = new File(home, "scenes/$pack")
+    project(":scenes:$pack").buildFileName = '../pack.gradle'
+}

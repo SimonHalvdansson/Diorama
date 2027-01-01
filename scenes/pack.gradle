@@ -3,6 +3,8 @@ plugins {
     id 'com.android.asset-pack'
 }
 
+layout.buildDirectory.set(rootProject.layout.buildDirectory.dir("diorama-packs/$name"))
+
 assetPack {
     packName = project.name
     dynamicDelivery {

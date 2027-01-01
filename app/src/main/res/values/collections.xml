@@ -1,0 +1,5 @@
+<resources>
+    <string name="scenes_houses">Houses</string>
+    <string name="scenes_energy">Energy</string>
+    <string name="scenes_cities">Cities</string>
+</resources>

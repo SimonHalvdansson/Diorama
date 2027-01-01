@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.library'
+    alias(libs.plugins.compose.compiler)
+}
+
+if (rootDir != projectDir.parentFile) {
+    layout.buildDirectory.set(rootProject.layout.buildDirectory.dir('diorama'))
+}
+android {
+    namespace 'io.github.simonhalvdansson.diorama'
+    compileSdk { version = release(37) { minorApiLevel = 1 } }
+    defaultConfig { minSdk 34 }
+    buildFeatures { compose true }
+    testOptions.unitTests.all {
+        inputs.files(fileTree('src/main/assets'),
+            fileTree('../scenes') { include '*/src/main/assets/**' },
+            file('../viewer/catalog.json')
+        ).withPropertyName('sceneFiles').withPathSensitivity(PathSensitivity.RELATIVE)
+    }
+}
+
+dependencies {
+    api libs.activity.compose
+    api libs.compose.foundation
+    api libs.lifecycle.compose
+    implementation libs.androidx.core
+    api libs.asset.delivery
+    testImplementation libs.junit
+    testImplementation libs.json
+}
+java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
+
+// The library can live outside the consuming checkout. Never reuse a
+// compiler lookup table from another root or a different set of public extensions.
+def sharedSources = fileTree('src/main/java') { include '**/*.kt' }
+tasks.configureEach {
+    if (name.startsWith('compile') && name.endsWith('Kotlin')) {
+        inputs.files(sharedSources).withPropertyName('dioramaSources').withPathSensitivity(PathSensitivity.ABSOLUTE)
+    }
+}

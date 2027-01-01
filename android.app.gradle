@@ -1,0 +1,10 @@
+// Asset packs attach to the application, even though the renderer lives in the library.
+def packs = project(':scenes').childProjects.keySet()
+def inside = providers.gradleProperty('scenes').getOrElse('').tokenize(', ')
+if ('all' in inside) inside = packs
+if (inside - packs) throw new GradleException("Missing Diorama packs: ${inside - packs}")
+android {
+    assetPacks = (packs - inside).collect { ":scenes:$it".toString() }
+    sourceSets.main.assets.srcDirs(inside.collect { project(":scenes:$it").file("src/main/assets") })
+}
+dependencies { implementation project(':diorama') }
