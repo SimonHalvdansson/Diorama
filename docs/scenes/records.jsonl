@@ -119,7 +119,7 @@
 {"id":"santander","intent":"Separate overlapping sails with bold colour and pattern.","weakness":"Tiny traces of the background at the distant shoreline, largest 5 × 5 px on the right of the wide view."}
 {"id":"seixal","intent":"Keep the two historic boats easy to tell apart at evening.","weakness":"The rebuilt road passes all 72 edge checks. A few pixels show through the far cobbles near the bench and kiosk at full tilt."}
 {"id":"seville","intent":"Trace the arc of the square across the canal."}
-{"id":"sintra","intent":"Keep the pond and swans sheltered between the trees.","weakness":"Water needs to agree in the catalog, masks and app."}
+{"id":"sintra","intent":"Keep the pond and swans sheltered between the trees."}
 {"id":"sofia","intent":"Separate the tree line and foothills in early light."}
 {"id":"solar","intent":"Introduce pastoral scale between long rows of panels."}
 {"id":"solingen","intent":"Let a line of lit carriages reveal the scale of the bridge.","weakness":"Near-black timber joints show up in the automatic check. The beams and diagonal braces are present."}
