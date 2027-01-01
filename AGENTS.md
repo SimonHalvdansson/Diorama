@@ -11,8 +11,12 @@ This repository owns the Blender scenes, all Android render assets and shaders, 
 5. Run `python tools/studio/screen.py --stage ID` and `python tools/studio/compare.py ID`. Inspect flagged areas and the rest of the artwork in both cameras. Check framing, camera reset, orbit, motion, wireframe and the full lighting range in [the studio](http://127.0.0.1:8765/). Publish with the release tool. Include the thumbnail, and regenerate small previews for packed cities. Record intent, remaining flaws and next work with `python tools/studio/record.py ID`.
 6. Never run a Gradle clean or Git clean here. The ignored build directory holds the original lossless renders. Commit only final versions of binary art. Push in batches below 2 GB. Client version pins belong in client repositories.
 
+## Public gallery
+
+The [Pages site](https://simonhalvdansson.github.io/Diorama/) is served from the [gallery build](gallery/README.md). It follows the published catalog on main. After changes to the site, catalog or packing formats run `python gallery/build.py` and `python -m unittest discover -s gallery`. Keep the local studio, staging area and queue data out of the deployment.
+
 ## Build check
 
 Use JDK 21 and Android SDK 37.1. On Windows set `$env:JAVA_HOME` to the JDK and run `.\gradlew.bat assembleDebug testDebugUnitTest`. On Mac use the JDK under Android Studio’s Contents/jbr/Contents/Home and run `./gradlew assembleDebug testDebugUnitTest`. Rebuild after Android resource changes. Run `python tools/scene_groups.py --check` and `python -m unittest discover -s tools` for the tools. The nine Blender-only tests need Blender's Python. Use the asset, lighting and framing tests as well as visual review.
 
-Never run or change a connected Android device without an explicit request. No emulator is required for scene work. For client integration, use the public Kotlin API under `app/src/main/java/io/github/simonhalvdansson/diorama/`. Open scene files through `Context.openScene`. Keep `SceneStore`, `SceneSurface`, `Hillside`, sensors and light handling independent of any particular app.
+Never run or change a connected Android device without an explicit request. No emulator is required for scene work. For client integration, use the public Kotlin API under `app/src/main/java/io/github/simonhalvdansson/diorama/`. Open scene files through `Context.openScene`. Keep `SceneStore`, `SceneSurface`, `SceneCanvas`, sensors and light handling independent of any particular app.

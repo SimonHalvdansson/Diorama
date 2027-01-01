@@ -1,10 +1,14 @@
 # Diorama
 
-A library of illustrated, animated landscapes for Android. Browse 355 dioramas, from an Alpine house to the ports of the Baltic. The eight [game-inspired scenes](docs/scenes/games.md) are available in Elsewhere. [Flux](https://github.com/SimonHalvdansson/Flux) and [Elsewhere](https://github.com/SimonHalvdansson/Elsewhere) consume the same library.
+A library of illustrated, animated landscapes for Android. The initial collection contains 347 places, from an Alpine house to the ports of the Baltic. [Flux](https://github.com/SimonHalvdansson/Flux) and [Elsewhere](https://github.com/SimonHalvdansson/Elsewhere) consume the same library.
+
+[**Explore all 347 scenes online**](https://simonhalvdansson.github.io/Diorama/) · [Amsterdam at night](https://simonhalvdansson.github.io/Diorama/#amsterdam/night)
+
+Search by place or landmark, change the light, zoom in and share the URL of your view. The [public gallery](gallery/README.md) works in a browser with no installation.
 
 <p><img src="viewer/thumbnails/alpine.webp" width="24%" alt="Alpine house"> <img src="viewer/thumbnails/amsterdam.webp" width="24%" alt="Amsterdam"> <img src="viewer/thumbnails/oulu.webp" width="24%" alt="Oulu"> <img src="viewer/thumbnails/offshore.webp" width="24%" alt="Offshore turbines"></p>
 
-## Browse
+## Local studio
 
 Clone with `git clone --depth 1 https://github.com/SimonHalvdansson/Diorama.git`. Allow roughly 5 GB for the current checkout and its Git objects. From this folder run `python viewer/serve.py --from-scripts` with Python 3.10+ and Blender on your PATH. The first run downloads the pinned Three.js modules. Only the first 3D visit to each uncached camera needs Blender. No Android SDK is needed to explore the collection.
 
@@ -12,9 +16,20 @@ Clone with `git clone --depth 1 https://github.com/SimonHalvdansson/Diorama.git`
 * [Status](http://127.0.0.1:8765/status) follows the local render queue and shows the published catalog.
 * [Review](http://127.0.0.1:8765/review) lists local before-and-after batches created with `python tools/studio/compare.py`. Generated comparisons stay on the machine where the review ran.
 
+## Repository map
+
+| Area | Where to look |
+| --- | --- |
+| Scene definitions | [Catalog](viewer/catalog.json), `tools/scene_<id>.py` and [shared Blender helpers](tools/blender_kit.py) |
+| Painting and model pipeline | [Renderer guide](tools/RENDERING.md), [painting exporter](tools/export_landscape.py), [painting packer](tools/pack_landscapes.py) and [model packer](tools/pack_models.py) |
+| Android | [Kotlin sources](app/src/main/java/io/github/simonhalvdansson/diorama/) including `SceneCanvas`, `SceneLight`, `PaintingRenderer`, `ModelRenderer` and `SceneStore` |
+| Web | [Public gallery](gallery/README.md) and [local studio](viewer/README.md) |
+
+Run `python tools/scene_paths.py amsterdam` to find a scene’s assets. The published files keep their original `assets/hillside/` paths for compatibility with existing Android downloads and packs.
+
 ## Create and maintain scenes
 
-Start with [AGENTS.md](AGENTS.md) and the [scene handoff](docs/scenes/README.md). The [studio workflow](tools/studio/README.md) covers every step from checking the worker to reviewing details and publishing. [Drawing](docs/scenes/drawing.md), [city notes](docs/scenes/cities.md), [research](docs/scenes/research/README.md) and [asset formats](tools/HILLSIDE.md) explain the art and the renderers.
+Start with [AGENTS.md](AGENTS.md) and the [scene handoff](docs/scenes/README.md). The [studio workflow](tools/studio/README.md) covers every step from checking the worker to reviewing details and publishing. [Drawing](docs/scenes/drawing.md), [city notes](docs/scenes/cities.md), [research](docs/scenes/research/README.md) and [asset formats](tools/RENDERING.md) explain the art and the renderers.
 
 | Task | Starting point |
 | --- | --- |
