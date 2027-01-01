@@ -9,7 +9,7 @@ from city_districts import District
 from city_kit import city_paving, roof_trim
 from city_plots import Plots, fit_plot
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, aim_camera, foliage, key, lighting, moments
+from blender_kit import TreeSpan, aim_camera, foliage, key, lighting, moments
 
 incline=10.71
 distance=219.457

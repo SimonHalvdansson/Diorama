@@ -18,7 +18,7 @@ import numpy as np
 
 from city_kit import city_bond, city_paving, city_parts
 from country_homes import Frame, finish, leaf
-from hillside import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
 
 helling, blikk = 13.5, 2.75
 aim_camera(xyz(0.,-focus*cos(radians(helling)),blikk+focus*sin(radians(helling))),helling,480.)

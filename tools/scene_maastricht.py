@@ -21,7 +21,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, target, opzij = 12.,2.4,1.5              # opzij: the camera stands a little to the right of the origin
 lean = radians(pitch)
@@ -32,7 +32,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from city_plots import Plots
 from civic import arch, lathe, polygon, rings, saloon, tricolour, tyre_offset
-from hillside import Batch, TreeSpan, color, foliage, key, moments, sunrise, sunset
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments, sunrise, sunset
 
 worp, lens = Random(1298), bd.Lens()
 

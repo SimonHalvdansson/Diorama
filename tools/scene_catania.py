@@ -10,7 +10,7 @@ import backdrop as bd
 from city_plots import Plots
 from civic import saloon, strollers, tricolour, tyre_offset
 from country_homes import Frame, finish
-from hillside import aim_camera, color, focus, foliage, key, moments
+from blender_kit import aim_camera, color, focus, foliage, key, moments
 
 
 pitch, distance, target = 11.5, 216., 4.2

@@ -8,7 +8,7 @@ from math import atan2, cos, hypot, pi, sin
 from random import Random
 from mathutils import Vector
 from city_plots import prune
-from hillside import Batch, TreeSpan, ball, box, color, lamp, leaves, material, mesh, surface, up, xyz, yaw
+from blender_kit import Batch, TreeSpan, ball, box, color, lamp, leaves, material, mesh, surface, up, xyz, yaw
 
 
 # Created on demand. Each alias has a private name so that a city's landmark can
@@ -869,7 +869,7 @@ def city_planter(x,d,z,w=1.6,depth=.68,h=.43,mat='stone',rot=0):
 
 def city_bough(label,seed,branches,tones,size,density=1.):
     """A near bank tree. Lay out limbs on the camera plane in (x, height, depth)."""
-    from hillside import foliage, pitch
+    from blender_kit import foliage, pitch
 
     rand=Random(seed)
     bark=_Parts()

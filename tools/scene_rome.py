@@ -8,7 +8,7 @@ Vittoriano are behind the viewer. The evening sun stands on the right.
 from math import hypot, tau
 from random import Random
 
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 # Look through the broken side into the arena while keeping the surviving
 # orders between the time picker and price chart.

@@ -20,7 +20,7 @@ from common import build, explain, word
 def in_blender():
     from mathutils import Vector
     from mathutils.bvhtree import BVHTree
-    from hillside import C, S, sc
+    from blender_kit import C, S, sc
     x, d, z = map(float, word('at').split(','))
     point, reach = Vector((C*x+S*d, -S*x+C*d, z)), float(word('reach'))
 

@@ -1,9 +1,9 @@
 # City packs
 
-Diorama has 355 scenes, 2.4 GB in all. A bundle may hold 500 MB in the app itself, so most cities are optional: the app ships a small preview of them, and Google Play delivers the pictures and 3D models when the user asks for a city (Play Asset Delivery, on demand).
+Diorama has 347 scenes, 2.4 GB in all. A bundle may hold 500 MB in the app itself, so most cities are optional: the app ships a small preview of them, and Google Play delivers the pictures and 3D models when the user asks for a city (Play Asset Delivery, on demand).
 
 * **In the app:** the 8 houses, the 13 energy scenes and 8 cities (Stockholm, Oslo, Copenhagen, Amsterdam, Paris, London, Berlin, Helsinki).
-* **From Google Play:** the other 318 cities in 92 packs. A city pack holds 1 to 5 neighbouring cities and is 7 to 34 MB large. Elsewhere adds the [Games](../docs/scenes/games.md) pack for eight original settings.
+* **From Google Play:** the other 318 cities in 92 packs. A city pack holds 1 to 5 neighbouring cities and is 7 to 34 MB large.
 * Debug and sideload APKs can download individual scenes from the pinned GitHub commit after confirmation. The shared `android.catalog.gradle` generates a file manifest with lengths and SHA-256 hashes. The Play release omits the manifest. Set `-PdirectScenes=false` for local Play tests. Exclude packs in a client with `dioramaExcludedPacks` in gradle.properties.
 
 [`app/src/main/assets/scene_packs.txt`](../app/src/main/assets/scene_packs.txt) is the only list. `android.settings.gradle` makes a module of every line, the app looks up there where a scene lives, and so do all Python tools through [`tools/scene_paths.py`](../tools/scene_paths.py). A scene that is not listed is part of the app.
@@ -38,7 +38,7 @@ python tools/pack_previews.py bergen               # after its pictures changed,
 python tools/pack_previews.py --prune              # drop previews of scenes that are now in the app
 ```
 
-`tools/register_scene.py` puts a new scene straight into the pack given with `--pack NAME`, see [`tools/HILLSIDE.md`](../tools/HILLSIDE.md).
+`tools/register_scene.py` puts a new scene straight into the pack given with `--pack NAME`, see [`tools/RENDERING.md`](../tools/RENDERING.md).
 
 For each new city, add its scene ID, price area and centre coordinates to [scene-cities.csv](../app/src/main/assets/globe/scene-cities.csv). Keep the largest city first in each area. The picker previews that city the first time someone opens Cities without a saved city. **Find a nearby city** asks for approximate location on demand and compares it with the centres on the phone, up to 100 km away. It never changes the price area or downloads a pack. `CitySuggestionsTest` checks coverage.
 

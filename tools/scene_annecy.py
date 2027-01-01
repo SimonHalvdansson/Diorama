@@ -11,7 +11,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage, key, lighting, moments
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage, key, lighting, moments
 
 pente, mire = radians(13.5), 2.9
 aim_camera(xyz(0.,-focus*cos(pente),mire+focus*sin(pente)),13.5,480)

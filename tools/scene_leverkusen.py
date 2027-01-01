@@ -15,7 +15,7 @@ from random import Random
 import numpy as np
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 neigung, ziel = 16., 2.5
 winkel = radians(neigung)
@@ -24,7 +24,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,ziel))
 
 import backdrop as bd  # reads the camera above
 from civic import frieze, lathe, polygon, rings, strollers
-from hillside import Batch, TreeSpan, color, foliage, key, moments, sunrise, sunset
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments, sunrise, sunset
 
 lens = bd.Lens()
 hand = Random(1912)

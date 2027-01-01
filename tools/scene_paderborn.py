@@ -13,7 +13,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 neigung, ziel = 17., 4.2
 kipp = radians(neigung)
@@ -24,7 +24,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_paving, city_parts
 from city_plots import Plots
 from civic import archivolt, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import Batch, TreeSpan, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments
 
 plots, los, lens = Plots(), Random(1870), bd.Lens()
 DOM, DW = (-.5,-.3), radians(-20.)             # the middle of its west front, and the turn of its axis

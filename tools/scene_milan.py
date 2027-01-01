@@ -12,7 +12,7 @@ from random import Random
 from city_districts import District
 from city_kit import city_bond, roof_light, roof_trim
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers, tricolour
-from hillside import aim_camera, color
+from blender_kit import aim_camera, color
 
 rise_angle = 11.6
 eye = 211.5

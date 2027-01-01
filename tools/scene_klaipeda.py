@@ -16,7 +16,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 14., 190., 2.6
 tilt = radians(pitch)
@@ -26,7 +26,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from civic import lathe, rings, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 lot, lens = Random(1252), bd.Lens()       # the year in which the castle was founded
 žemė = lens.recede(9.,0.,112.,.4205)      # one ground from the quays to the lagoon

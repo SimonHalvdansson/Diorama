@@ -9,7 +9,7 @@ from random import Random
 import backdrop as bd
 from city_plots import Plots
 from civic import frieze, lathe, rings, strollers
-from hillside import TreeSpan, aim_camera, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, foliage, key, moments
 
 pitch, aim = 14., 3.63
 sight = radians(pitch)

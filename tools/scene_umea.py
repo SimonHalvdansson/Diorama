@@ -14,7 +14,7 @@ from mathutils import Vector
 
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from country_homes import Frame, finish
-from hillside import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
 
 pitch, mål = 13., 3.9
 vinkel = radians(pitch)

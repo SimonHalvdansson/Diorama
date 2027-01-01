@@ -16,7 +16,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, target = 15., 4.6
 lean = radians(pitch)
@@ -26,7 +26,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from civic import arch, archivolt, lathe, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 dice, lens = Random(1265), bd.Lens()
 GATA = radians(24.)                                 # the turn of the streets and of the castle

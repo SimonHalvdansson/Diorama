@@ -15,7 +15,7 @@ from city_districts import District
 from city_kit import city_parts
 from civic import frieze, lathe as turned, rings
 from country_homes import Frame, finish, leaf
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 
 pitch, distance, target = 17.21, 217., 4.174

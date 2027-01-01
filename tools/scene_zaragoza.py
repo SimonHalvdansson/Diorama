@@ -15,7 +15,7 @@ from mathutils.bvhtree import BVHTree
 import numpy as np
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers
 from city_districts import District
-from hillside import Batch, TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, foliage, key, moments
 
 pitch = 10.2
 sight = radians(pitch)

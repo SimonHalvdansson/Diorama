@@ -145,7 +145,7 @@ def take_portrait(site, receipt, blender):
         return None
     print('Portrait geometry verified', site, flush=True)
     return [blender, '-b', '--factory-startup', '--python-exit-code', '1', str(target),
-            '-P', 'tools/export_hillside.py']
+            '-P', 'tools/export_landscape.py']
 
 
 def wait_for_gpu(folder):

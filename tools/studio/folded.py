@@ -26,7 +26,7 @@ def in_blender():
     import numpy as np
     from mathutils import Vector
     import model_layers
-    from hillside import C, S, sc
+    from blender_kit import C, S, sc
     site = sys.argv[sys.argv.index('--')+3]
     graph, camera = bpy.context.evaluated_depsgraph_get(), sc.camera
     width, height = sc.render.resolution_x, sc.render.resolution_y = 2304, 2438

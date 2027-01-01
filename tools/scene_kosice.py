@@ -7,7 +7,7 @@ round the cathedral and leaves to the upper left. The church shows its long sout
 from math import acos, atan2, cos, exp, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 16.5, 215., 4.2
 tilt = radians(pitch)
@@ -17,7 +17,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import archivolt, frieze, lathe, polygon, rings, strollers
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 plots, paint = Plots(), Random(1369)
 

@@ -4,7 +4,7 @@ from random import Random
 
 import bmesh
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage
 
 pitch, mira = 12.5, 3.4
 slope = radians(pitch)

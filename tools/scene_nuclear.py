@@ -1,6 +1,6 @@
 """Lakeside power station. Executed with the modelling helpers from landscapes.py."""
 from math import radians
-from hillside import aim_camera, lighting, key, moments, foliage, color
+from blender_kit import aim_camera, lighting, key, moments, foliage, color
 
 # Both crops use the same plant and shoreline. Leave room at the sides for
 # landscape travel, and carry the inlet below the portrait frame.

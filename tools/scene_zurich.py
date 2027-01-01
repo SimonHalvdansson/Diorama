@@ -8,7 +8,7 @@ poles and the near quay with its planes, river steps and boats to let.
 from math import asin, atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 from mathutils.noise import noise
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments, pitch
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments, pitch
 
 # Look over the whole stretch of river between the bridge and the churches.
 # Place the reference plane on the church terraces. The snow line and the

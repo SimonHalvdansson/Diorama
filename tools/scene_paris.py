@@ -15,7 +15,7 @@ from random import Random
 import bmesh
 import numpy as np
 
-from hillside import aim_camera, color, key, moments, palettes, foliage
+from blender_kit import aim_camera, color, key, moments, palettes, foliage
 
 ornament=Random(1931)
 

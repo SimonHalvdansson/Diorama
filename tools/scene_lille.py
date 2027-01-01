@@ -7,7 +7,7 @@ which leaves for Roubaix. Euralille stands to the right and the plain of Flander
 from math import atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 17., 232., 3.
 tilt = radians(pitch)
@@ -17,7 +17,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, foliage
+from blender_kit import TreeSpan, foliage
 
 plots = Plots()    # houses and everything else that stands
 vides = Plots()    # streets and squares, closed to houses only

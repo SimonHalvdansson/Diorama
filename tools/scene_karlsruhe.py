@@ -9,7 +9,7 @@ from random import Random
 
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, aim_camera, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, foliage, key, moments
 
 incline = 17.
 slope = radians(incline)

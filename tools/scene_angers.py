@@ -10,7 +10,7 @@ the castle, Pont de la Basse-Chaîne. The bridges and the abbey have moved in fr
 from math import atan2, cos, exp, hypot, pi, radians, sin, sqrt, tau
 from random import Random
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage, key, moments
 
 pitch, cible = 12.2, 4.4
 pente = radians(pitch)

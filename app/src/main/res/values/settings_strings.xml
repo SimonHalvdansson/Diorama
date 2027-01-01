@@ -348,14 +348,6 @@
     <string name="scene_umea">Umeå</string>
     <string name="scene_leiden">Leiden</string>
     <string name="scene_salerno">Salerno</string>
-    <string name="scene_relay">Relay Heights</string>
-    <string name="scene_sluice">Floodgate Nine</string>
-    <string name="scene_prismbay">Prism Bay</string>
-    <string name="scene_orchidline">Orchid Line</string>
-    <string name="scene_sporefall">Sporefall</string>
-    <string name="scene_fenlight">Fenlight</string>
-    <string name="scene_emberport">Ember Port</string>
-    <string name="scene_coldvault">Cold Vault</string>
     <string name="scene_problem_network">Google Play can’t be reached. Check your connection and try again.</string>
     <string name="scene_problem_space">There isn’t enough free space on this phone.</string>
     <string name="scene_problem_store">Google Play only delivers cities to an app that was installed from there.</string>

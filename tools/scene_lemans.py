@@ -13,7 +13,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage, key, moments
 
 pitch, cible = 13.4, 5.9
 pente = radians(pitch)

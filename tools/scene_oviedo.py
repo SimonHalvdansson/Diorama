@@ -12,7 +12,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import Batch, TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, foliage, key, moments
 
 pitch, target = 14., 4.8
 angle = radians(pitch)

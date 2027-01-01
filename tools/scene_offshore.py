@@ -6,7 +6,7 @@ lighthouse lies on the right.
 """
 from math import copysign
 from random import Random
-from hillside import aim_camera, color, key, moments, solar_position
+from blender_kit import aim_camera, color, key, moments, solar_position
 from scene_paths import art
 
 wide = 'wide' in args
@@ -421,7 +421,7 @@ import numpy as np
 import backdrop as bd
 from city_kit import city_parts
 from civic import lathe, rings
-from hillside import C, S
+from blender_kit import C, S
 
 group('11  •  Horns Rev')
 bd.air(dawn='b98a9d',day='8fabca',evening='ab8a9c',dusk='7b5a86',night='2c3671')

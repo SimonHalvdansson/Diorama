@@ -11,7 +11,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 15.5, 190., 3.3
 tilt = radians(pitch)
@@ -21,7 +21,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import frieze, lathe, polygon, rings
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 lens, plots, los = bd.Lens(), Plots(), Random(1725)
 K, M = .43, .6                                 # scene metres per metre of a house, and of the mill in the middle

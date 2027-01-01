@@ -22,7 +22,7 @@ from math import atan2, hypot, radians, tau
 from random import Random
 from city_plots import Plots, fit_plot
 from civic import archivolt, lathe, polygon, rings
-from hillside import Batch, TreeSpan, aim_camera, color, foliage
+from blender_kit import Batch, TreeSpan, aim_camera, color, foliage
 
 incline=14.
 distance=280.

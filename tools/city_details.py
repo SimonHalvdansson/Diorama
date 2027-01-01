@@ -8,7 +8,7 @@ def ground_patch(material, across, along, height, *, cells, surface='Road bed', 
     to turn them into (x, depth) along a road or river. Bounds are inclusive.
     Use only on dry ground. Keep the patch below its visible neighbours.
     """
-    from hillside import grid_mesh, xyz
+    from blender_kit import grid_mesh, xyz
 
     nx, ny = cells
     a, b = across

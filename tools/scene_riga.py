@@ -10,7 +10,7 @@ from random import Random
 from numpy import interp
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers
 from city_districts import District
-from hillside import aim_camera, foliage, key, moments
+from blender_kit import aim_camera, foliage, key, moments
 
 pitch = 10.4
 sight = radians(pitch)

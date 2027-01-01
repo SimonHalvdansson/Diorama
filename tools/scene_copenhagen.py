@@ -1,6 +1,6 @@
 """Copenhagen • Nyhavn from the south quay, in metres along and across the canal."""
 from random import Random
-from hillside import focus, foliage, obj, pitch
+from blender_kit import focus, foliage, obj, pitch
 
 tide = -2.46
 grade = 1.70

@@ -8,7 +8,7 @@ from math import radians
 from random import Random
 from city_districts import District
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers, tricolour
-from hillside import aim_camera, color, foliage, key, lighting, moments
+from blender_kit import aim_camera, color, foliage, key, lighting, moments
 
 incline=11.713
 distance=225.617

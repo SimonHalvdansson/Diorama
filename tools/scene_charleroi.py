@@ -9,7 +9,7 @@ the left. The blast furnace, the steelworks, the winding tower and the cooling t
 from math import atan2, cos, hypot, pi, radians, sin, sqrt, tau
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 14., 220., 3.6
 tilt = radians(pitch)
@@ -20,7 +20,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_pantiles
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 plots, lens = Plots(), bd.Lens()
 tirage = Random(6000)

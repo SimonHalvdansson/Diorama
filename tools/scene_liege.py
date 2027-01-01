@@ -15,7 +15,7 @@ import numpy as np
 from mathutils import Vector
 from mathutils.geometry import delaunay_2d_cdt
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 14., 210., 4.
 tilt = radians(pitch)
@@ -26,7 +26,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_pantiles
 from city_plots import Plots
 from civic import arch, archivolt, lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 plots, lens, hasard = Plots(), bd.Lens(), Random(4000)
 

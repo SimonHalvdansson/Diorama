@@ -22,7 +22,7 @@ import numpy as np
 
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from country_homes import Frame, finish, leaf
-from hillside import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
 
 nagib, cilj = 11.6, 4.6
 aim_camera(xyz(0.,-focus*cos(radians(nagib)),cilj+focus*sin(radians(nagib))),nagib,480.)

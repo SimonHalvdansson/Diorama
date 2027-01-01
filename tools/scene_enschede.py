@@ -15,7 +15,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13., 190., 4.5
 tilt = radians(pitch)
@@ -25,7 +25,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_parts, city_paving
 from civic import archivolt, lathe, polygon, rings
-from hillside import TreeSpan, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import TreeSpan, color, focus, foliage, key, moments, sunrise, sunset
 
 lot = Random(1979)
 PEIL, KIM = -.34, .428                    # the level of the pond, and the horizon in the frame

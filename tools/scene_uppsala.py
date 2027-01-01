@@ -10,7 +10,7 @@ from functools import lru_cache
 from math import atan2, copysign, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 15.5, 200., 5.2
 tilt = radians(pitch)
@@ -20,7 +20,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import archivolt, lathe, polygon, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 GATA = -radians(13.4)            # the street grid, whose lanes lean right on their way up from the river
 AXEL = -radians(38.)             # the cathedral, choir towards the viewer

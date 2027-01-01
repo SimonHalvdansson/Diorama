@@ -113,7 +113,7 @@ class OverlapTests(unittest.TestCase):
                 self.assertIsNone(pipeline.take_portrait('lund', {**receipt, **stale}, 'blender'))
                 self.assertEqual(original.read_bytes(), b'previous')
             command = pipeline.take_portrait('lund', receipt, 'blender')
-            self.assertEqual(command[-3:], [str(original), '-P', 'tools/export_hillside.py'])
+            self.assertEqual(command[-3:], [str(original), '-P', 'tools/export_landscape.py'])
             self.assertNotIn('tools/landscapes.py', command)
             self.assertEqual(original.read_bytes(), b'next')
             self.assertIsNone(pipeline.take_portrait('lund', receipt, 'blender'))

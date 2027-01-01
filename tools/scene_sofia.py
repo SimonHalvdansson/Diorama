@@ -14,7 +14,7 @@ from random import Random
 import numpy as np
 from city_districts import District
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import Batch, TreeSpan, aim_camera, color, foliage, key, material, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, foliage, key, material, moments
 
 incline=10.8
 distance=253

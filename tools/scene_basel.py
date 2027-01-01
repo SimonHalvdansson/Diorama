@@ -12,7 +12,7 @@ from random import Random
 import backdrop as bd
 from city_plots import Plots
 from civic import frieze, lathe, rings, strollers
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments
 
 tilt, reach = radians(12.), 220.
 aim_camera(xyz(0,-reach*cos(tilt),4+reach*sin(tilt)),12.,480)

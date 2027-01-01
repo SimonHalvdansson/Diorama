@@ -10,7 +10,7 @@ from mathutils.bvhtree import BVHTree
 from city_kit import city_parts
 from civic import rings
 from country_homes import Frame, finish
-from hillside import aim_camera, color, foliage
+from blender_kit import aim_camera, color, foliage
 from scene_paths import art
 
 # Look down the chain of islets from across the cape. The longer lens keeps

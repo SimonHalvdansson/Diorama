@@ -18,14 +18,14 @@ from random import Random
 
 import numpy as np
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage, key, lighting, mats, moments, palettes
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage, key, lighting, mats, moments, palettes
 
 AIM, TILT = 5.1, radians(18.)
 aim_camera(xyz(0.,-focus*cos(TILT),AIM+focus*sin(TILT)),18.,480.)
 sc['orbit_target'] = tuple(xyz(0.,0.,AIM))
 
 import backdrop as bd  # reads the camera above
-import hillside
+import blender_kit
 from city_plots import Plots
 from civic import frieze, lathe, polygon, rings, tricolour
 
@@ -1442,7 +1442,7 @@ def danube():
     ob = mesh('Дунав',[xyz(*p) for p in zip(x.tolist(),d.tolist(),z.tolist())],fs.tolist(),'Fjord',True)
     t = (np.interp(d,FAR,SHOWN)-SHORE)/(.525-SHORE)             # 0 at the far shore, 1 at the quay
     path = lambda at: np.exp(-((u-at)/(.62+1.5*np.clip(t,0.,1.)))**2)
-    for name,v in (('Foam',wake(x,d)),('Far',np.clip(1.-t,0.,1.)),('Sunset',path(hillside.sunset)),('Sunrise',path(hillside.sunrise))):
+    for name,v in (('Foam',wake(x,d)),('Far',np.clip(1.-t,0.,1.)),('Sunset',path(blender_kit.sunset)),('Sunrise',path(blender_kit.sunrise))):
         ob.data.attributes.new(name=name,type='FLOAT',domain='POINT').data.foreach_set('value',np.asarray(v,np.float32))
     g = bd._Graph(material('Fjord'))
     mark = lambda k: g.node('Attribute',attribute_name=k).outputs['Fac']

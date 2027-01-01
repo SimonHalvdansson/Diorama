@@ -13,7 +13,7 @@ from random import Random
 
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 17., 190., 4.2
 tilt = radians(pitch)
@@ -25,7 +25,7 @@ import backdrop as bd  # reads the camera above
 import numpy as np
 from city_plots import Plots
 from civic import lathe, polygon, rings, strollers, tricolour
-from hillside import Batch, TreeSpan, color, foliage, key, moments, sunrise, sunset
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments, sunrise, sunset
 
 los, plots = Random(1354), Plots()
 siatka = radians(-22.)                      # the streets run north to south, away from the viewer to the right

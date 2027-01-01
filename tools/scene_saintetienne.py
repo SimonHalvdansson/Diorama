@@ -12,7 +12,7 @@ left, the castle of Roche-la-Molière and the crest of the Forez with Pierre-sur
 from math import acos, atan2, cos, hypot, pi, radians, sin, sqrt, tan
 from random import Random
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage
 
 pitch, but = 12.6, 3.4
 penche = radians(pitch)

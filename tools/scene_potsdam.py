@@ -20,7 +20,7 @@ import numpy as np
 from city_kit import city_material
 from civic import lathe, strollers
 from country_homes import Frame, finish
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments
 
 incline, aim = 12.2, -.2
 slope = radians(incline)
@@ -858,7 +858,7 @@ def fontaene(name, x, d, z, h, seed=38):
     return ob
 
 
-from hillside import sunset as sky_side
+from blender_kit import sunset as sky_side
 STRAHL = 6.5
 fontaene('Große Fontäne • steam',*park(0,BRUNNEN),SPIEGEL,STRAHL)
 surface('Gischt','eef6f6',.5,texture=('a9c9cf',(7.,7.,7.),.02))

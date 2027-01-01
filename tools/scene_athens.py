@@ -14,7 +14,7 @@ from city_districts import District
 from city_kit import city_pantiles, city_paving
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers
-from hillside import TreeSpan, aim_camera, color, foliage, key, lighting, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, lighting, moments
 
 incline=9.37
 distance=251

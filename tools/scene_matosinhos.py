@@ -18,7 +18,7 @@ import numpy as np
 
 from city_kit import city_pantiles
 from country_homes import Frame, finish, haze
-from hillside import aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
 
 rumo = 322.                                       # bearing of the view
 pitch, target = 25., 3.9

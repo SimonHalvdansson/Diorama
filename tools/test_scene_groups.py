@@ -25,12 +25,12 @@ class CollectionTest(unittest.TestCase):
                 groups.assign([dict(i) for i in self.items], [subject], name)
 
     def test_fictional_city_rig_keeps_a_separate_gallery(self):
-        self.items.append({'id': 'example', 'collection': 'Cities', 'gallery': 'Games',
+        self.items.append({'id': 'example', 'collection': 'Cities', 'gallery': 'Gardens',
                            'description': 'Dunes · Track $1'})
         code, titles = groups.generate(self.items)
-        self.assertIn('Scene.EXAMPLE -> SceneGroup.Games', code)
+        self.assertIn('Scene.EXAMPLE -> SceneGroup.Gardens', code)
         self.assertIn(r'Scene.EXAMPLE -> "Dunes · Track \$1"', code)
-        self.assertIn('name="scenes_games">Games', titles)
+        self.assertIn('name="scenes_gardens">Gardens', titles)
         with self.assertRaises(ValueError):
             groups.assign(self.items, ['example'], 'Energy')
 

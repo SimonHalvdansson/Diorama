@@ -6,7 +6,7 @@ between them. The angles are drawn closer together than they are.
 """
 from math import degrees
 from random import Random
-from hillside import key, moments
+from blender_kit import key, moments
 from country_homes import (Frame, arch_stones, broadleaf, camera, coping, finish,
                            flower_cluster, lane, laying_course, leaf, leafy_crown,
                            pot, sward, wall, window)
@@ -713,7 +713,7 @@ import backdrop as bd
 from city_kit import city_parts
 from city_plots import Plots
 from civic import lathe, rings, strollers
-from hillside import color
+from blender_kit import color
 from math import hypot, tan
 
 for layer in range(5):

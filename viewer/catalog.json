@@ -345,13 +345,5 @@
   {"id":"maastricht","name":"Maastricht","description":"The old bridge over the Meuse","collection":"Cities","water":true,"portraitBias":0.2,"landscapeBias":0.118,"landscapeShift":-0.044,"perspectiveDistance":190},
   {"id":"umea","name":"Umeå","description":"Midsummer in the city of birches","collection":"Cities","water":true,"portraitBias":-0.18,"landscapeBias":0.118,"landscapeShift":-0.044,"perspectiveDistance":190},
   {"id":"leiden","name":"Leiden","description":"Old ships on the Galgewater","collection":"Cities","water":true,"portraitBias":-0.18,"landscapeBias":0.118,"landscapeShift":-0.044,"perspectiveDistance":190},
-  {"id":"salerno","name":"Salerno","description":"Arechi's castle above the gulf","collection":"Cities","water":true,"portraitBias":0.05,"landscapeBias":0.118,"landscapeShift":-0.044,"perspectiveDistance":190},
-  {"id":"relay","name":"Relay Heights","description":"Scarlet service run · Mirror’s Edge","collection":"Cities","gallery":"Games","portraitBias":-0.025,"landscapeBias":0.14,"landscapeShift":0,"perspectiveDistance":46},
-  {"id":"sluice","name":"Floodgate Nine","description":"Maintenance canal · Mirror’s Edge","collection":"Cities","water":true,"gallery":"Games","portraitBias":-0.035,"landscapeBias":0.14,"landscapeShift":0,"perspectiveDistance":34},
-  {"id":"prismbay","name":"Prism Bay","description":"Ocean district · Mirror’s Edge Catalyst","collection":"Cities","water":true,"gallery":"Games","portraitBias":-0.045,"landscapeBias":0.14,"landscapeShift":0,"perspectiveDistance":42},
-  {"id":"orchidline","name":"Orchid Line","description":"Magnetic rail · Mirror’s Edge Catalyst","collection":"Cities","gallery":"Games","portraitBias":-0.03,"landscapeBias":0.14,"landscapeShift":0,"perspectiveDistance":44},
-  {"id":"sporefall","name":"Sporefall","description":"Perimeter · Marathon","collection":"Cities","gallery":"Games","portraitBias":-0.024,"landscapeBias":0.14,"landscapeShift":0,"perspectiveDistance":41},
-  {"id":"fenlight","name":"Fenlight","description":"Dire Marsh · Marathon","collection":"Cities","water":true,"gallery":"Games","portraitBias":-0.023,"landscapeBias":0.14,"landscapeShift":0,"perspectiveDistance":43},
-  {"id":"emberport","name":"Ember Port","description":"Outpost · Marathon","collection":"Cities","gallery":"Games","portraitBias":-0.034,"landscapeBias":0.14,"landscapeShift":0,"perspectiveDistance":44},
-  {"id":"coldvault","name":"Cold Vault","description":"Cryo Archive · Marathon","collection":"Cities","water":true,"gallery":"Games","portraitBias":-0.02,"landscapeBias":0.14,"landscapeShift":0,"perspectiveDistance":35}
+  {"id":"salerno","name":"Salerno","description":"Arechi's castle above the gulf","collection":"Cities","water":true,"portraitBias":0.05,"landscapeBias":0.118,"landscapeShift":-0.044,"perspectiveDistance":190}
 ]

@@ -18,7 +18,7 @@ from random import Random
 
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 17., 205., 3.7
 tilt = radians(pitch)
@@ -29,7 +29,7 @@ eye = 0., -distance*cos(tilt)
 import backdrop as bd  # reads the camera above
 from city_plots import Plots, tramway
 from civic import arch, archivolt, lathe, polygon, rings, strollers
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 look, plots = Random(1930), Plots()
 axa, K, near = radians(7.), .21, 12.

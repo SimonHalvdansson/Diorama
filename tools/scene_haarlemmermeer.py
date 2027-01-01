@@ -15,7 +15,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13., 190., 3.8
 tilt = radians(pitch)
@@ -25,7 +25,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts
 from civic import lathe, rings, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 lot = Random(1852)                        # the year in which the lake fell dry
 lens = bd.Lens()

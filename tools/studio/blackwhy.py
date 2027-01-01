@@ -121,7 +121,7 @@ def in_blender():
     leaves = re.compile(r'canop|crown|trees|leaf|leaves|laub|courtyard|hedge|shrub|flower|vine|heather|ground cover', re.I)
     scene = bpy.context.scene
     job = json.loads(Path(sys.argv[sys.argv.index('--')+1]).read_text())
-    # The city's saved .blend is portrait. export_hillside subsequently
+    # The city's saved .blend is portrait. export_landscape subsequently
     # widens it to cover both crops. Use the actual raster for every lens.
     w, h = job['size']
     scene.render.resolution_x, scene.render.resolution_y = w, h

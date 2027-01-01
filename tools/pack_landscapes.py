@@ -25,7 +25,7 @@ def bake_command(site, wide, blender='blender'):
     """Supersample both energy views or the single shared city image in Cycles."""
     cmd = [blender, '-b', '--factory-startup', '--python-exit-code', '1']
     if site == 'alpine':
-        cmd.extend(['-P', 'tools/hillside.py', '-P', 'tools/export_hillside.py'])
+        cmd.extend(['-P', 'tools/blender_kit.py', '-P', 'tools/export_landscape.py'])
     else:
         cmd.extend(['-P', 'tools/landscapes.py'])
     if CATALOG[site].get('collection') == 'Cities':
@@ -220,7 +220,7 @@ def pack(site, wide, destination, only=False):
     if city:
         size = (2304, 2438)
     if (source / 'villa.mesh').read_bytes()[:4] != b'FLX4':
-        raise ValueError(f'Rebuild {site} geometry with export_hillside.py')
+        raise ValueError(f'Rebuild {site} geometry with export_landscape.py')
     copyfile(source / 'villa.mesh', target / 'villa.mesh')
     foreground = not city and site != 'offshore'
     water = CATALOG[site].get('water')

@@ -4,7 +4,7 @@ The camera looks north along the coast. The sun goes down inland on the left, th
 """
 from math import hypot, radians
 from random import Random
-from hillside import aim_camera, color, key, moments
+from blender_kit import aim_camera, color, key, moments
 
 
 # Look along the service aisles and over the front corner of the compound.
@@ -1004,7 +1004,7 @@ import numpy as np
 import backdrop as bd
 from city_kit import city_parts
 from civic import lathe, rings
-from hillside import C, S
+from blender_kit import C, S
 from mathutils.bvhtree import BVHTree
 
 bd.air(dawn='c3a3b4', day='aac6e2', evening='bfa3b4', dusk='76658f', night='24345f')

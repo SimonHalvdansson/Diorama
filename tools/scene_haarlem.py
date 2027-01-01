@@ -15,7 +15,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13., 190., 3.8
 tilt = radians(pitch)
@@ -26,7 +26,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts
 from civic import lathe, polygon, rings, strollers, tricolour
 from dutch_gables import gabled_roof, gevel
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 lot, peil = Random(1779), -.8             # the year of the mill. The water lies this far below the quays
 lens = bd.Lens()

@@ -3,7 +3,7 @@
 from math import radians
 from random import Random
 from country_homes import Frame, finish
-from hillside import aim_camera, color, key, moments, foliage
+from blender_kit import aim_camera, color, key, moments, foliage
 
 # Fit the chimney and quay between the price and the chart.
 wide = 'wide' in args

@@ -16,7 +16,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, cible = 12.5, 8.
 pente = radians(pitch)
@@ -27,7 +27,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from city_plots import Plots
 from civic import arch, archivolt, lathe, rings, saloon, strollers, tricolour, tyre_offset
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 sort, lentille = Random(1934), bd.Lens()
 

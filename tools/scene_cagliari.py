@@ -14,7 +14,7 @@ import numpy as np
 from mathutils import Vector
 
 from country_homes import Frame, finish
-from hillside import aim_camera, color, far_mesh, foliage, key, lamp, moments, sunrise, sunset
+from blender_kit import aim_camera, color, far_mesh, foliage, key, lamp, moments, sunrise, sunset
 
 inclina, distanza = radians(11.5), focus
 aim_camera(xyz(0.,-distanza*cos(inclina),3.6+distanza*sin(inclina)),11.5,480.)

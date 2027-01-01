@@ -6,7 +6,7 @@ farther round is drawn closer: City Hall (317) and Akershus (302) on the left, V
 Ekeberg (130) and Sørenga (133) on the right.
 """
 import numpy as np
-from hillside import aim_camera, bevel, color
+from blender_kit import aim_camera, bevel, color
 
 # Centre the complete diagonal quay, leaving room for the kayak under
 # the folds of the Opera House and the Barcode skyline behind them.
@@ -1759,7 +1759,7 @@ horizon()
 # drawn a little over half that size, `mål` units to the metre, which suits the people on the marble.
 from math import hypot, radians
 from random import Random
-from hillside import focus, foliage
+from blender_kit import focus, foliage
 
 mål = .55
 odde, vinkel = (7.1,-76.7), radians(26)

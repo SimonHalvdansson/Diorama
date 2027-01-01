@@ -1,6 +1,6 @@
 # Studio helpers
 
-Small scripts that check, bake and publish the scenes. They build on `tools/preview_scene.py`, `tools/scene_queue.py` and the packers. How to draw a scene is in [drawing.md](../../docs/scenes/drawing.md), how both renderers work in [HILLSIDE.md](../HILLSIDE.md), the gallery and the status page in [viewer/README.md](../../viewer/README.md).
+Small scripts that check, bake and publish the scenes. They build on `tools/preview_scene.py`, `tools/scene_queue.py` and the packers. How to draw a scene is in [drawing.md](../../docs/scenes/drawing.md), how both renderers work in [RENDERING.md](../RENDERING.md), the gallery and the status page in [viewer/README.md](../../viewer/README.md).
 
 Run them from the repository root. `--help` prints what a script is for, how to call it and how to read its output.
 
@@ -25,7 +25,7 @@ Full checks write the familiar board and text file and a structured verdict in `
 
 Use the sheets to choose what to examine closely. Keep the normal review of the framing, architecture, lighting, free orbit, wireframe and motion in both orientations. A checker cannot tell whether the composition is good.
 
-For a gap at a paving joint, fix the adjoining edges first. If two grids have different slopes or spacing, [city_details.py](../city_details.py) has a small `ground_patch` for dry ground. Use `festoon` for a sagging cord with pennants or custom hanging details. [Examples and limits](../HILLSIDE.md#local-city-details) explain the units, clearances and checks. Import the helper only in scenes that use it.
+For a gap at a paving joint, fix the adjoining edges first. If two grids have different slopes or spacing, [city_details.py](../city_details.py) has a small `ground_patch` for dry ground. Use `festoon` for a sagging cord with pennants or custom hanging details. [Examples and limits](../RENDERING.md#local-city-details) explain the units, clearances and checks. Import the helper only in scenes that use it.
 
 ## From an idea to the app
 

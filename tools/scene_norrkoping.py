@@ -10,7 +10,7 @@ from math import atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
 import numpy as np
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13., 200., 2.5
 tilt = radians(pitch)
@@ -19,7 +19,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 
 import backdrop as bd  # reads the camera above
 from civic import archivolt, lathe, polygon, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 NEAR = 23.
 ÖVRE, MELLAN, NEDRE = -.35, -2.05, -3.4      # the three levels of the river

@@ -12,7 +12,7 @@ from city_districts import District
 from city_plots import fit_plot
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers, tricolour
 from city_kit import roof_light
-from hillside import aim_camera, camera, foliage
+from blender_kit import aim_camera, camera, foliage
 from model_layers import TREE_ROWS
 
 incline=7.47

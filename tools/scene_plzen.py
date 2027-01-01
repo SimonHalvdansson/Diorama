@@ -9,7 +9,7 @@ the ring lie the engineering works and Skvrňany, the Mže meadows and Sylván o
 from math import acos, atan2, cos, exp, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 16., 200., 4.2
 tilt = radians(pitch)
@@ -20,7 +20,7 @@ import backdrop as bd  # reads the camera above
 from city_plots import Plots
 import civic
 from civic import archivolt, frieze, lathe, polygon, rings, strollers, tyre_offset
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 from mathutils import Vector
 
 paint = Random(1295)

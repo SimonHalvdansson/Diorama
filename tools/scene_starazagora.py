@@ -12,7 +12,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 NAKLON, RAZST, CEL = 24.5, 190., 12.
 aim_camera(xyz(0.,-RAZST*cos(radians(NAKLON)),CEL+RAZST*sin(radians(NAKLON))),NAKLON,480.)
@@ -21,7 +21,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,CEL))
 import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_paving, city_parts
 from civic import archivolt, frieze, lathe, polygon, rings
-from hillside import Batch, TreeSpan, color, foliage, material, up
+from blender_kit import Batch, TreeSpan, color, foliage, material, up
 
 zar = Random(1877)
 lente = bd.Lens()

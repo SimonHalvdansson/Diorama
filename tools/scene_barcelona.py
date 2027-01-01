@@ -6,7 +6,7 @@ from mathutils import Vector
 
 from city_plots import Plots, fit_plot
 from country_homes import Frame, finish, haze, leaf
-from hillside import aim_camera, color, focus, foliage, key, lamp, moments, sky_plan
+from blender_kit import aim_camera, color, focus, foliage, key, lamp, moments, sky_plan
 
 
 pitch, distance, target = 18.12, 228., 4.06

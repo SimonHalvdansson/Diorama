@@ -42,7 +42,7 @@ python tools/pack_models.py --bake geothermal
 python viewer/serve.py --export geothermal
 ```
 
-The first command runs Blender for both cameras, packs the lightweight Android assets and writes `viewer/thumbnails/geothermal.webp` from the evening render. The second uses the same saved geometry to bake the Android 3D model and its surface textures. The last command updates the studio’s review models. Pass several IDs to the packers to process several scenes. Omit `--bake` to repack existing renders. Use `--thumbnails-only` with `pack_landscapes.py` to refresh only the gallery. The [art guide](../tools/HILLSIDE.md) covers previews, lighting, the two app renderers and asset formats.
+The first command runs Blender for both cameras, packs the lightweight Android assets and writes `viewer/thumbnails/geothermal.webp` from the evening render. The second uses the same saved geometry to bake the Android 3D model and its surface textures. The last command updates the studio’s review models. Pass several IDs to the packers to process several scenes. Omit `--bake` to repack existing renders. Use `--thumbnails-only` with `pack_landscapes.py` to refresh only the gallery. The [art guide](../tools/RENDERING.md) covers previews, lighting, the two app renderers and asset formats.
 
 After a shared change, rebuild all affected scenes and use `python viewer/serve.py --export all`. If only the studio exporter changed, the export command is sufficient. With a missing Blender file it builds the geometry from the procedural sources and reuses the packaged light maps. Add `--from-scripts` to force that path. All three commands accept `--blender` followed by the executable path.
 

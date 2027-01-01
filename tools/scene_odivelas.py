@@ -17,7 +17,7 @@ import numpy as np
 from city_kit import city_bond, city_pantiles, city_paving, city_parts
 from civic import lathe, rings, strollers
 from country_homes import Frame, finish, leaf
-from hillside import aim_camera, color, focus, foliage, key, lamp, material, mesh, moments, surface
+from blender_kit import aim_camera, color, focus, foliage, key, lamp, material, mesh, moments, surface
 
 rumo = 310.                                       # bearing of the view
 pitch, target = 23., 4.

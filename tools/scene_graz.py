@@ -12,7 +12,7 @@ from random import Random
 from city_districts import District
 from city_plots import Plots
 from civic import frieze, lathe, polygon, rings, saloon, strollers, tyre_offset
-from hillside import TreeSpan, aim_camera, color, lamp, leaves, material, mesh, surface, xyz
+from blender_kit import TreeSpan, aim_camera, color, lamp, leaves, material, mesh, surface, xyz
 
 pitch, distance, target = 11., 240., 6.75
 aim_camera(xyz(0,-distance*cos(radians(pitch)),target+distance*sin(radians(pitch))),pitch,470.)

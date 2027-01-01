@@ -12,7 +12,7 @@ street and 4.5 m at the castle, which wears its look of 1864: a pale block, a cr
 from math import atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import TreeSpan, aim_camera, focus, foliage
+from blender_kit import TreeSpan, aim_camera, focus, foliage
 
 pitch, cel = 11.4, 3.5
 spad = radians(pitch)

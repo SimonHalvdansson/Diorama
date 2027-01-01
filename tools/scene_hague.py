@@ -9,7 +9,7 @@ from math import atan2, hypot, radians
 from random import Random
 from civic import arch, archivolt, lathe, polygon, rings, strollers, tricolour
 from city_districts import District
-from hillside import aim_camera, foliage, key, moments
+from blender_kit import aim_camera, foliage, key, moments
 
 pitch = 15.
 sight = radians(pitch)

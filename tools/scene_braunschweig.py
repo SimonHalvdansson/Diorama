@@ -6,7 +6,7 @@ the cathedral, while the long north side of the cathedral lies in shade.
 from math import atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target, side = 19., 233., 5.2, .35
 tilt = radians(pitch)
@@ -16,7 +16,7 @@ sc['orbit_target'] = tuple(xyz(side,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 plots = Plots()
 paint = Random(1031)

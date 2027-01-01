@@ -7,7 +7,7 @@ from random import Random
 from city_kit import city_parts
 from civic import rings
 from country_homes import Frame, finish
-from hillside import aim_camera, bevel, color, foliage
+from blender_kit import aim_camera, bevel, color, foliage
 
 # Lift above the spillways to see the impoundment between the crest and the
 # wooded bank. Keep the station windows clear at the standard portrait crop.
@@ -113,7 +113,7 @@ rng.seed(195)
 for index in range(3):
     x=.575+index*2.27
     phase=rand(0,2*pi)
-    # export_hillside.py recovers flight time from the local height.
+    # export_landscape.py recovers flight time from the local height.
     # A fluted sheet contracts at release and fans into uneven filaments.
     def cascade(i,j):
         u,t=.5-i/24,j/64

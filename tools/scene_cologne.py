@@ -8,7 +8,7 @@ from random import Random
 import bmesh
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers
 from city_districts import District
-from hillside import Batch, C, S, TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import Batch, C, S, TreeSpan, aim_camera, color, foliage, key, moments
 
 pitch = 12.6
 sight = radians(pitch)

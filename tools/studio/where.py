@@ -18,7 +18,7 @@ from common import build, explain, word
 def in_blender():
     import re
     import numpy as np
-    from hillside import C, S, sc
+    from blender_kit import C, S, sc
     local = np.array(((C, -S, 0), (S, C, 0), (0, 0, 1)))
     for ob in sc.objects:
         if ob.type == 'MESH' and ob.data.vertices and re.search(word('find'), ob.name, re.I):

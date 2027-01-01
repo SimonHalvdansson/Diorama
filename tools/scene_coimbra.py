@@ -15,7 +15,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage, key, moments, sunrise, sunset
 
 queda = radians(13.)
 aim_camera(xyz(0.,-focus*cos(queda),8.+focus*sin(queda)),13.,480.)

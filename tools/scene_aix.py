@@ -17,7 +17,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pente, cible = 13.5, 4.6
 aim_camera(xyz(0.,-focus*cos(radians(pente)),cible+focus*sin(radians(pente))),pente,480.)
@@ -26,7 +26,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,cible))
 import backdrop as bd  # reads the camera above
 from city_kit import city_pantiles, city_parts, city_paving
 from civic import lathe, rings
-from hillside import TreeSpan, color, foliage, key, lamp, moments
+from blender_kit import TreeSpan, color, foliage, key, lamp, moments
 
 lens, hasard = bd.Lens(), Random(1902)              # the year in which Cézanne moved into his studio on this hill
 PLAINE, PROCHE, LOIN, FIN = -5., 13., 64., 92.      # level of the plain, where it begins to recede, where things have shrunk to a quarter, its end

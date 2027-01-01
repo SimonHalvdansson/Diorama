@@ -8,7 +8,7 @@ from math import cos, hypot, sin, pi
 from random import Random
 
 from city_kit import city_bond, city_material, city_parts, roof_light, roof_trim
-from hillside import C, S, color, grid_mesh, key, moments, surface, xyz
+from blender_kit import C, S, color, grid_mesh, key, moments, surface, xyz
 
 
 class District:

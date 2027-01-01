@@ -13,7 +13,7 @@ from math import atan2, hypot, tau, radians
 from random import Random
 from city_districts import District
 from civic import lathe, rings, frieze, arch, archivolt, strollers, saloon
-from hillside import Batch, TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, foliage, key, moments
 
 distance,pitch,focus = 299.14,24.892,3.391
 aim_camera(xyz(0,-distance*cos(radians(pitch)),focus+distance*sin(radians(pitch))),pitch,472.59)

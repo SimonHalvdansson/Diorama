@@ -14,7 +14,7 @@ from mathutils import Vector
 from city_kit import city_parts
 from civic import arch as opening, frieze, lathe, rings
 from country_homes import Frame, finish, haze, leaf
-from hillside import Batch, TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, foliage, key, moments
 
 
 pitch, distance, target = 10.897, 231.431, 4.83

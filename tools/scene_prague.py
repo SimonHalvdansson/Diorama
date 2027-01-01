@@ -5,7 +5,7 @@ groups of trees, steps where the swans are fed, and on the water the landing sta
 ships, tour boats, pedal boats and the ice breakers of the bridge."""
 from math import acos, hypot
 from random import Random
-from hillside import TreeSpan, aim_camera, bevel, camera, color, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, bevel, camera, color, foliage, key, moments
 from city_kit import city_bond, city_material, city_parts, city_paving
 from city_plots import Plots
 from civic import frieze, lathe, strollers

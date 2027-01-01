@@ -12,7 +12,7 @@ from functools import lru_cache
 from math import atan2, copysign, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 14.5, 196., 4.4
 tilt = radians(pitch)
@@ -22,7 +22,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import lathe, polygon, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 ITA = radians(30.)               # east on the map, as an angle from the x axis
 M, KM = .32, .326                # one real metre in the village, and at the church

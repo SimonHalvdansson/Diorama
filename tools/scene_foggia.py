@@ -11,7 +11,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13.5, 190., 2.9
 tilt = radians(pitch)
@@ -21,7 +21,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import archivolt, frieze, lathe, polygon, rings
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 lens, plots, caso = bd.Lens(), Plots(), Random(1731)      # the year of the earthquake that brought the baroque storeys
 CITTA, PIANA, MONTE = .4555, .4285, .4275                  # where the town, the fields and the foot of the mountain end in the frame

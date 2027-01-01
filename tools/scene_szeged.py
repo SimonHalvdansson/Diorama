@@ -11,7 +11,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 11.5, 190., 4.69
 tilt = radians(pitch)
@@ -20,7 +20,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 
 import backdrop as bd  # reads the camera above
 from civic import archivolt, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 VÍZ, RAKPART = -1.35, -.78       # the river and the lower quay, the streets of the town are at 0
 kocka = Random(1879)

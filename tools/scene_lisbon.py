@@ -6,7 +6,7 @@ along the tracks and the neighbourhood slopes down towards the Tagus.
 from random import Random
 from city_districts import District
 from country_homes import Frame, finish
-from hillside import aim_camera, bevel, foliage, key, moments
+from blender_kit import aim_camera, bevel, foliage, key, moments
 
 # Look down the hill from well above the crossing. The long lens keeps the
 # church and the south bank legible behind the tram and its overhead wires.

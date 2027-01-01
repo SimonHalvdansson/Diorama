@@ -1,7 +1,7 @@
 """Skeppsbron, Gamla Stan. The German Church and an archipelago steamer."""
 
 from random import Random
-from hillside import aim_camera, color, key, moments, sc
+from blender_kit import aim_camera, color, key, moments, sc
 
 # Look over the steamship's upper deck and the roofs of Stadsholmen, west along
 # Riddarfjärden. The long lens holds the waterline and Tyska kyrkan in one portrait crop.

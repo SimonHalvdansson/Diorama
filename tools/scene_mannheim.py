@@ -6,7 +6,7 @@ import backdrop as bd
 import numpy as np
 from civic import saloon, strollers
 from country_homes import Frame, finish, leaf
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 from mathutils import Vector
 
 pitch, distance, target = 15., 190., 5.73

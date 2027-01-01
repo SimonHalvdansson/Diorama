@@ -9,7 +9,7 @@ The square with the carousel and the tram street come from other corners of the 
 from math import atan2, cos, hypot, pi, radians, sin, sqrt, tau
 from random import Random
 
-from hillside import Batch, TreeSpan, aim_camera, color, focus, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, focus, foliage, key, moments
 
 pitch, cible = 15., 6.4
 pente = radians(pitch)

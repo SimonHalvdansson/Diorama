@@ -21,7 +21,7 @@ import numpy as np
 from civic import arch, archivolt, frieze, lathe, polygon, ribbed_roof, rings, strollers
 from city_districts import District
 from city_plots import Plots, fit_plot
-from hillside import Batch, TreeSpan, aim_camera, camera, foliage, leaves
+from blender_kit import Batch, TreeSpan, aim_camera, camera, foliage, leaves
 from model_layers import TREE_ROWS
 
 # Lower the sightline across the festival so both crosses clear the far

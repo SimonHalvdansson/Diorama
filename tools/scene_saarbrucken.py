@@ -9,7 +9,7 @@ The ironworks have been cold since 1986: no smoke.
 from math import atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage
 
 pitch, ziel = 12.6, 3.4
 neigung = radians(pitch)

@@ -14,7 +14,7 @@ Piazza della Vittoria, the houses and the outline of the hills are drawn from me
 from math import atan2, cos, exp, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 17.5, focus, 5.6
 tilt = radians(pitch)
@@ -24,7 +24,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, archivolt, lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, foliage
+from blender_kit import TreeSpan, foliage
 
 plots = Plots()
 caso = Random(303)

@@ -14,7 +14,7 @@ from math import atan2, hypot, radians, tau
 from random import Random
 from civic import arch, archivolt, frieze, lathe, palm_stem, polygon, rings, strollers
 from city_districts import District
-from hillside import Batch, TreeSpan, aim_camera, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, foliage, key, moments
 import numpy as np
 
 pitch = 15.

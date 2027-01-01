@@ -18,7 +18,7 @@ from city_districts import District
 from city_kit import city_bond, city_material, roof_trim
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, strollers
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 15.731, 229.841, 5.108
 aim_camera(xyz(0, -distance*cos(radians(pitch)), target+distance*sin(radians(pitch))),

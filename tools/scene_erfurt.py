@@ -10,7 +10,7 @@ St Severi face the viewer, and we see their north sides.
 from math import atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 17., 234., 3.7
 tilt = radians(pitch)
@@ -21,7 +21,7 @@ import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import archivolt, frieze, lathe, polygon, rings, strollers, tricolour
 from city_details import festoon
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 NEAR, WASSER = 17., -1.6        # where the far town begins, and the level of the Gera
 MITTE, WINKEL = (1.9,-1.), radians(52.)

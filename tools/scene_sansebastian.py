@@ -12,7 +12,7 @@ from random import Random
 import numpy as np
 
 from country_homes import Frame, finish, haze
-from hillside import TreeSpan, aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
 
 pitch, target = 15., 7.
 angle = radians(pitch)

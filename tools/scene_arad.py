@@ -10,7 +10,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 INCL = 25.
 aim_camera(xyz(0.,-1.-focus*cos(radians(INCL)),focus*sin(radians(INCL))),INCL,480.)
@@ -19,7 +19,7 @@ sc['orbit_target'] = tuple(xyz(0.,-7.,.6))
 import bpy
 import backdrop as bd  # reads the camera above
 from civic import arch, archivolt, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 from mathutils.geometry import tessellate_polygon
 
 zar = Random(1763)

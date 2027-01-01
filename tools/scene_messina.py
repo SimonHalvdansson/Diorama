@@ -15,7 +15,7 @@ import numpy as np
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from civic import tricolour
 from country_homes import Frame, finish, haze, leaf
-from hillside import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
 
 pitch, target = 15., 2.
 angle = radians(pitch)

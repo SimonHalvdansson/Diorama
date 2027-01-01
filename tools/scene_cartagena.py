@@ -15,7 +15,7 @@ import numpy as np
 from city_kit import city_pantiles, city_paving
 from civic import tricolour
 from country_homes import Frame, finish, haze, leaf, wall
-from hillside import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
 
 # A low view past the theatre opens the harbour mouth at dawn and sunset.
 pitch, target = 13.21, 2.36

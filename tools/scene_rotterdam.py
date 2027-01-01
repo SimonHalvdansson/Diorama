@@ -11,7 +11,7 @@ from city_districts import District
 from city_kit import city_bond, city_material
 from country_homes import Frame, finish as finish_frames
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 distance,pitch,target = 243.21,8.414,5.952
 aim_camera(xyz(0,-distance*cos(radians(pitch)),target+distance*sin(radians(pitch))),pitch,411.219)

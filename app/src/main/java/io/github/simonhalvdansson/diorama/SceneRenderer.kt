@@ -9,7 +9,7 @@ abstract class SceneRenderer(private val maxResident: Int = Exposure.entries.siz
     protected val weights = FloatArray(5)
     private val startWeights = FloatArray(5)
     private val targetWeights = FloatArray(5)
-    private var previous: HillsideLight? = null
+    private var previous: SceneLight? = null
     private var transitionStart = 0f
     protected var west = 0f
         private set
@@ -44,7 +44,7 @@ abstract class SceneRenderer(private val maxResident: Int = Exposure.entries.siz
     // Interpolate from the currently displayed mix so an interrupted change never snaps.
     // Only the active bakes survive the transition. All of this runs on the EGL thread.
     fun draw(
-        light: HillsideLight,
+        light: SceneLight,
         seconds: Float,
         pan: Float,
         tilt: Offset,

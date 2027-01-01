@@ -1,7 +1,7 @@
-"""Alternative Diorama landscapes using the camera, sky, light timeline and planting in hillside.py.
+"""Alternative Diorama landscapes using the camera, sky, light timeline and planting in blender_kit.py.
 Preview: blender -b --factory-startup -P tools/landscapes.py -- 1140 16 city
 Export:  blender -b --factory-startup -P tools/landscapes.py -- 1872 34 hydro export
-Names: see viewer/catalog.json. Use pack_landscapes.py or pack_hillside.ps1 to encode the mobile files.
+Names: see viewer/catalog.json. Use pack_landscapes.py or pack_landscapes.ps1 to encode the mobile files.
 """
 from pathlib import Path
 import sys
@@ -11,7 +11,7 @@ import bpy
 from mathutils import Vector, Matrix
 
 sys.path.insert(0, str(Path(__file__).parent))
-from hillside import (sc, args, group, mesh, material, box, rod, rock, lamp, column, ball,
+from blender_kit import (sc, args, group, mesh, material, box, rod, rock, lamp, column, ball,
     surface, glazing, glazing_wall, screen, wood, trim, oak, stone, frames, up, sofa, Batch,
     far_mesh, back, xyz, yaw, C, S, pine, birch, tuft, needles, leaves, tussock,
     atmosphere, grid_mesh, rotor_blades, rng, choose, rand, city_view, focus)
@@ -46,7 +46,7 @@ def slab(x,d,z,w,l,h,m,b=.012):
 
 def pull_back(distance):
     """Fit a tall landmark without resizing its buildings, lights or surroundings."""
-    from hillside import aim_camera, camera, pitch
+    from blender_kit import aim_camera, camera, pitch
     aim_camera(camera.location - xyz(0,cos(pitch),-sin(pitch))*distance, 9.7, 340)
     for layer in sc.objects:
         if layer.name.startswith('Valley '):
@@ -289,6 +289,6 @@ elif 'export' in args:
     if name in ('wind','offshore'):
         sc.render.filepath=str(out/'thumbnail.png')
         bpy.ops.render.render(write_still=True)
-    runpy.run_path(str(Path(__file__).with_name('export_hillside.py')))
+    runpy.run_path(str(Path(__file__).with_name('export_landscape.py')))
 else:
     bpy.ops.render.render(write_still=True)

@@ -1383,38 +1383,6 @@ object AppearancePreferences {
         SALERNO(
             "salerno", R.string.scene_salerno, hasWater = true, isCity = true,
             landscapeBias = 0.118f, portraitBias = 0.05f, landscapeShift = -0.044f,
-        ),
-        RELAY(
-            "relay", R.string.scene_relay, isCity = true,
-            landscapeBias = 0.14f, portraitBias = -0.025f, landscapeShift = 0f,
-        ),
-        SLUICE(
-            "sluice", R.string.scene_sluice, hasWater = true, isCity = true,
-            landscapeBias = 0.14f, portraitBias = -0.035f, landscapeShift = 0f,
-        ),
-        PRISMBAY(
-            "prismbay", R.string.scene_prismbay, hasWater = true, isCity = true,
-            landscapeBias = 0.14f, portraitBias = -0.045f, landscapeShift = 0f,
-        ),
-        ORCHIDLINE(
-            "orchidline", R.string.scene_orchidline, isCity = true,
-            landscapeBias = 0.14f, portraitBias = -0.03f, landscapeShift = 0f,
-        ),
-        SPOREFALL(
-            "sporefall", R.string.scene_sporefall, isCity = true,
-            landscapeBias = 0.14f, portraitBias = -0.024f, landscapeShift = 0f,
-        ),
-        FENLIGHT(
-            "fenlight", R.string.scene_fenlight, hasWater = true, isCity = true,
-            landscapeBias = 0.14f, portraitBias = -0.023f, landscapeShift = 0f,
-        ),
-        EMBERPORT(
-            "emberport", R.string.scene_emberport, isCity = true,
-            landscapeBias = 0.14f, portraitBias = -0.034f, landscapeShift = 0f,
-        ),
-        COLDVAULT(
-            "coldvault", R.string.scene_coldvault, hasWater = true, isCity = true,
-            landscapeBias = 0.14f, portraitBias = -0.02f, landscapeShift = 0f,
         );
 
         val hasTurbines get() = this == ALPINE || this == WIND || this == OFFSHORE

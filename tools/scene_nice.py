@@ -7,7 +7,7 @@ from math import hypot, radians
 from random import Random
 from city_districts import District
 from civic import arch, archivolt, frieze, lathe, palm_stem, polygon, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, aim_camera, color, foliage, key, lighting, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, lighting, moments
 
 incline=11.931
 distance=232.217

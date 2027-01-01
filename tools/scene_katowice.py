@@ -9,7 +9,7 @@ from functools import lru_cache
 from math import atan2, copysign, cos, hypot, pi, radians, sin, sqrt, tau
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13.5, 190., 4.25
 tilt = radians(pitch)
@@ -19,7 +19,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import frieze, lathe, rings, strollers
-from hillside import TreeSpan, color, foliage, key, lighting, moments
+from blender_kit import TreeSpan, color, foliage, key, lighting, moments
 
 plots = Plots()
 K = .31                        # one storey

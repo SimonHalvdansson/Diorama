@@ -14,7 +14,7 @@ from mathutils import Vector
 
 from city_kit import city_bond, city_parts, city_pantiles, city_paving
 from country_homes import Frame, finish, haze
-from hillside import aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
 
 pitch, target = 16.5, 4.2
 lutning = radians(pitch)

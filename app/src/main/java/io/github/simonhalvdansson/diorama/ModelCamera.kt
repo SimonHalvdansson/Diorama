@@ -25,7 +25,7 @@ fun Scene.modelPath(wide: Boolean): String {
 /** The reference eye is the first tab. Orbit its subject with a short dolly
  * away from it. The longer lenses need less angular travel to keep the same
  * miniature in view. Frame gestures adjust the crop independently. */
-internal class ModelCamera(val reference: SceneCamera, val pivot: Float) {
+internal class ModelCamera(val reference: SceneCamera, private val pivot: Float) {
     val eye = FloatArray(3)
     val axes = FloatArray(4)
     val crop = FloatArray(4)

@@ -15,7 +15,7 @@ from random import Random
 import numpy as np
 
 from country_homes import Frame, finish, leaf
-from hillside import aim_camera, color, focus, foliage, key, lamp, moments, surface
+from blender_kit import aim_camera, color, focus, foliage, key, lamp, moments, surface
 
 pitch, target = 16., 5.
 angle = radians(pitch)

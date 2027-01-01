@@ -6,7 +6,7 @@ import backdrop as bd
 import numpy as np
 from city_kit import city_parts
 from civic import rings
-from hillside import aim_camera, color, key, moments, solar_position
+from blender_kit import aim_camera, color, key, moments, solar_position
 from mathutils.bvhtree import BVHTree
 
 

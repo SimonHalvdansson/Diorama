@@ -6,7 +6,7 @@ from mathutils import noise
 
 from city_districts import District
 from country_homes import Frame, finish, haze, leaf
-from hillside import aim_camera, color, focus, foliage, key, moments
+from blender_kit import aim_camera, color, focus, foliage, key, moments
 
 
 pitch, distance, target = 24.471, 184.81, 1.653

@@ -10,7 +10,7 @@ St Nicholas in the Schei. Postăvaru lies well outside the frame on the right. T
 from math import acos, atan2, cos, exp, hypot, log, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 18., 226., 4.7
 tilt = radians(pitch)
@@ -20,7 +20,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import archivolt, frieze, lathe, rings, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 plots, paint = Plots(), Random(1477)
 

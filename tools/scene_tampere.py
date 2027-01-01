@@ -9,7 +9,7 @@ from functools import lru_cache
 from math import atan2, copysign, cos, exp, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 15., 215., 4.
 tilt = radians(pitch)
@@ -18,7 +18,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 
 import backdrop as bd  # reads the camera above
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 KATU = -.26                      # Satakunnankatu and Hämeenkatu, their west end farther away
 YLA, KESKI, ALA = -.16, -2.15, -3.35    # the three levels of the water

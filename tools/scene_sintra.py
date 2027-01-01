@@ -10,7 +10,7 @@ from random import Random
 from city_districts import District, ridge
 from city_plots import Plots, fit_plot
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, aim_camera, color, foliage, key, lighting, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, lighting, moments
 
 incline=10.373
 distance=260.117

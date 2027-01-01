@@ -15,7 +15,7 @@ from math import atan2, hypot, radians
 from random import Random
 from civic import frieze, lathe, rings, strollers
 from city_districts import District
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 pitch = 9.25
 distance = 1.54*focus

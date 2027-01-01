@@ -15,7 +15,7 @@ from collections import defaultdict
 from math import atan2, exp, hypot, tan
 from random import Random
 from civic import frieze as hipped, lathe as turned, polygon, rings, saloon, strollers, tyre_offset
-from hillside import TreeSpan, aim_camera, color, key, moments
+from blender_kit import TreeSpan, aim_camera, color, key, moments
 
 # Look down on the crossing just enough to separate the launch from the
 # bascule deck. The towers hide the full bus at both ends of its route.

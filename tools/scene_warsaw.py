@@ -10,7 +10,7 @@ from random import Random
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers
 from city_districts import District
 from city_plots import Plots, prune
-from hillside import TreeSpan, aim_camera, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, foliage, key, moments
 
 blocks = Plots()
 angle = 14.

@@ -16,7 +16,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import Batch, TreeSpan, aim_camera, color, focus, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, focus, foliage, key, moments
 
 discesa, MIRA = radians(13.5), 4.2
 aim_camera(xyz(0.,-focus*cos(discesa),MIRA+focus*sin(discesa)),13.5,480.)

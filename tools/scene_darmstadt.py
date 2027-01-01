@@ -18,7 +18,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import TreeSpan, aim_camera, color, foliage
+from blender_kit import TreeSpan, aim_camera, color, foliage
 
 neigung, richt = 15.5, 4.4
 aim_camera(xyz(0.,-focus*cos(radians(neigung)),richt+focus*sin(radians(neigung))),neigung,480.)

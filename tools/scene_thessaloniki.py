@@ -7,7 +7,7 @@ from mathutils import noise
 import backdrop as bd
 from civic import saloon, strollers, tyre_offset
 from country_homes import Frame, finish, leaf
-from hillside import aim_camera, color, foliage, key, moments, sunrise, sunset
+from blender_kit import aim_camera, color, foliage, key, moments, sunrise, sunset
 
 
 pitch, distance, target = 12.7, 190., 5.

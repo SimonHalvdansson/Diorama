@@ -21,7 +21,7 @@ from random import Random
 
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 14.5, 236., 3.3
 tilt = radians(pitch)
@@ -31,7 +31,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, rings, strollers, tricolour
-from hillside import Batch, TreeSpan, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments
 
 lens = bd.Lens()
 griglia = radians(26.)          # railway, motorway and the fields of the plain run up to the right

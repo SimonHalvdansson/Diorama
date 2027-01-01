@@ -13,7 +13,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13., 190., 2.5
 tilt = radians(pitch)
@@ -24,7 +24,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_pantiles
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 AGUA, VEGA, NEAR = -5.4, -4.5, 12.             # the river, the gardens beside it, and where the city starts to recede
 K = 1/6.8                                      # the cathedral is drawn in metres

@@ -7,7 +7,7 @@ Behind the rock, from the left: the Pentland Hills, the steeples of Bruntsfield 
 Hill, the New Town above Princes Street, the Firth of Forth with its bridges and the Ochil Hills.
 """
 
-from hillside import aim_camera, color, foliage, key, moments, palettes
+from blender_kit import aim_camera, color, foliage, key, moments, palettes
 from math import atan, hypot, sqrt, tan
 from random import Random
 

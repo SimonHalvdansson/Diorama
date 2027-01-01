@@ -10,7 +10,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 23.5, 170., 8.9
 tilt = radians(pitch)
@@ -21,7 +21,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_pantiles, city_parts
 from city_plots import Plots
 from civic import arch, archivolt, lathe, polygon, rings, saloon, tricolour
-from hillside import TreeSpan, foliage
+from blender_kit import TreeSpan, foliage
 
 azar = Random(1218)
 solares = Plots()

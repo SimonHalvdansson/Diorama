@@ -17,7 +17,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import Batch, C, S, TreeSpan, aim_camera, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import Batch, C, S, TreeSpan, aim_camera, color, focus, foliage, key, moments, sunrise, sunset
 
 NEIGUNG, BLICK = 14.5, 10.
 _n = radians(NEIGUNG)

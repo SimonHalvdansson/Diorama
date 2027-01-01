@@ -9,7 +9,7 @@ from random import Random
 from city_kit import city_parts
 from civic import lathe, rings
 from country_homes import Frame, finish
-from hillside import aim_camera, color, key, lighting, moments
+from blender_kit import aim_camera, color, key, lighting, moments
 
 wide = 'wide' in args
 extent = 20.4 if wide else 13.4

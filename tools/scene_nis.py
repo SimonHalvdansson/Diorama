@@ -8,7 +8,7 @@ stadium at Čair are pulled in towards the middle.
 from math import atan2, cos, exp, floor, hypot, log, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, mira = 17., 234., 4.
 nagib = radians(pitch)
@@ -18,7 +18,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,mira))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, saloon, strollers, tricolour
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 plots, oko = Plots(), bd.Lens()
 

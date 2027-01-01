@@ -4,7 +4,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 15.5, 200., 4.2
 tilt = radians(pitch)
@@ -13,7 +13,7 @@ sc['orbit_target'] = tuple(xyz(-2.,0.,target))
 
 import backdrop as bd  # reads the camera above
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers
-from hillside import TreeSpan, foliage
+from blender_kit import TreeSpan, foliage
 
 wahl = Random(1855)
 TAL = 13.5   # from the church terrace down to the streets

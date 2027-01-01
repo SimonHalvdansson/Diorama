@@ -12,7 +12,7 @@ from math import atan2, cos, exp, hypot, pi, radians, sin, sqrt, tau
 from random import Random
 
 import numpy as np
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments, sunrise, sunset
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments, sunrise, sunset
 from mathutils import Vector
 
 pitch, distance, target = 13., 200., 6.35

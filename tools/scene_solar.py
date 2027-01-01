@@ -3,7 +3,7 @@
 from math import atan, degrees, hypot, radians, sqrt
 from random import Random
 from country_homes import Frame, broadleaf, finish
-from hillside import aim_camera, color, foliage, key, moments, palettes, sunset
+from blender_kit import aim_camera, color, foliage, key, moments, palettes, sunset
 
 # Keep the rows separate, with the batteries at the centre and the two
 # fields meeting at the canal just below them.

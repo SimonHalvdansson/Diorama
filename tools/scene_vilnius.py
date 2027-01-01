@@ -19,7 +19,7 @@ from city_districts import District
 from city_plots import fit_plot
 from city_kit import roof_light, roof_trim
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 incline=10.
 distance=257.6

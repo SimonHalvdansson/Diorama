@@ -2,7 +2,7 @@
 from math import hypot, radians
 from random import Random
 from civic import archivolt, lathe, rings, strollers, tricolour
-from hillside import Batch, TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, foliage, key, moments
 
 # Frame the dome, passing train and launch together. The camera looks north-east
 # over Museum Island. The TV tower stands clear of the town hall clock.

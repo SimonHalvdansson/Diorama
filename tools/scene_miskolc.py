@@ -13,7 +13,7 @@ from mathutils import Vector
 
 from city_kit import city_bond, city_pantiles, city_parts
 from country_homes import Frame, finish
-from hillside import aim_camera, color, focus, foliage, key, moments
+from blender_kit import aim_camera, color, focus, foliage, key, moments
 
 pitch, target = 13., 3.9
 angle = radians(pitch)

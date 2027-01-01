@@ -13,7 +13,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, target = 16.5, 1.6
 lean = radians(pitch)
@@ -24,7 +24,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from city_details import festoon
 from civic import lathe, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage, key, moments, sunrise, sunset
+from blender_kit import TreeSpan, color, foliage, key, moments, sunrise, sunset
 
 dice, lens = Random(1832), bd.Lens()
 EAST = radians(22.)                                 # the turn of a church, its choir points east

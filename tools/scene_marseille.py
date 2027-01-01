@@ -11,7 +11,7 @@ from city_districts import District, ridge
 from city_kit import city_paving
 from city_plots import Plots, fit_plot
 from civic import arch, archivolt, frieze, lathe, rings, saloon, strollers, tricolour, tyre_offset
-from hillside import aim_camera, color
+from blender_kit import aim_camera, color
 
 distance, pitch, target = 218.6, 7.32, 5.122
 aim_camera(xyz(0, -distance*cos(radians(pitch)), target+distance*sin(radians(pitch))),

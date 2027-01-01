@@ -19,7 +19,7 @@ def export(site, wet):
         sys.exit(f'{site}: the saved scenes of a bake are not in {shown(RENDERS/site)}. Bake it again: python tools/scene_queue.py add {site}')
     for part, folder in folders:
         jobs.append((part, folder, (folder/'villa.mesh').read_bytes(), subprocess.Popen(
-            ['blender', '-b', str(folder/f'{site}.blend'), '--python-exit-code', '1', '-P', 'tools/export_hillside.py', '--', 'mesh-only'],
+            ['blender', '-b', str(folder/f'{site}.blend'), '--python-exit-code', '1', '-P', 'tools/export_landscape.py', '--', 'mesh-only'],
             cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)))
     masks = {}
     for part, folder, relief, job in jobs:

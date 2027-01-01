@@ -16,7 +16,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 neigung, ziel = 16., 4.2
 kipp = radians(neigung)
@@ -27,7 +27,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts
 from city_plots import Plots
 from civic import lathe, polygon, rings, tricolour
-from hillside import Batch, TreeSpan, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments
 
 plots, los, lens = Plots(), Random(1209), bd.Lens()
 sommer = ('c9503f','f1e6d2','3f6a8f','e2ad55','5e7f63','8d5f86','d98a70','eff0ea','39506a','b7c3b0','e8c84f','4f8fa8','f4f1e6','d9d2c0')

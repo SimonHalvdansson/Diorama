@@ -17,7 +17,7 @@ from mathutils import Vector
 
 from city_kit import city_bond, city_parts, city_paving
 from country_homes import Frame, finish, haze
-from hillside import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
 
 pitch, target = 14., 5.6
 angle = radians(pitch)

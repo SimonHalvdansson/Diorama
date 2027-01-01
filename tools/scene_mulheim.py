@@ -15,7 +15,7 @@ from random import Random
 import numpy as np
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, ziel = 13.4, 2.6
 neigung = radians(pitch)
@@ -25,7 +25,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,ziel))
 import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts
 from civic import arch, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments, sunrise, sunset
+from blender_kit import TreeSpan, color, foliage, key, moments, sunrise, sunset
 
 los, lens = Random(1926), bd.Lens()
 OBER, UNTER, INSEL, WEHR = -.35, -.95, .35, 1.      # water above and below the weir, the island, and where the river drops

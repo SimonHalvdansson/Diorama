@@ -10,7 +10,7 @@ from random import Random
 
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments
 
 incline, aim = radians(15.), -1.9
 aim_camera(xyz(0.,-focus*cos(incline),aim+focus*sin(incline)),15.,470.)

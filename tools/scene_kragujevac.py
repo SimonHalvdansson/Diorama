@@ -9,7 +9,7 @@ bridge on our bank, Amidža's Konak (315) and the Gymnasium (317) across the riv
 from math import atan2, copysign, cos, floor, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage
 
 pitch, mira = 16., 4.2
 nagib = radians(pitch)

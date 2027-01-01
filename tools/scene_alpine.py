@@ -1,6 +1,6 @@
 """The alpine meadow and, behind the solar terrace, the Bernese Oberland drawn from memory.
 
-hillside.py builds the house, the wood and the ridge with its two turbines and runs this script at its
+blender_kit.py builds the house, the wood and the ridge with its two turbines and runs this script at its
 end. The camera looks south (bearing about 170 degrees) across a lake at the foot of the Eiger, the Mönch
 and the Jungfrau, so the evening sun goes down on the right. Lake, village, viaduct and mountains are all
 painted on the sky: their names begin with "Valley • " and they cost nothing in the app.

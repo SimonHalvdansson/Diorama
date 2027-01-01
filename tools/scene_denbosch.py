@@ -18,7 +18,7 @@ from random import Random
 import numpy as np
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 11., 190., 2.75
 tilt = radians(pitch)
@@ -28,7 +28,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts
 from civic import archivolt, frieze, lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments, sunrise, sunset
+from blender_kit import TreeSpan, color, foliage, key, moments, sunrise, sunset
 
 lot, lens = Random(1185), bd.Lens()
 WATER, WEI, PAD, WAL = -1.04, -.82, -.7, .42       # water, meadow, footpath and rampart. The streets lie at 0

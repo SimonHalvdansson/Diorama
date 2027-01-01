@@ -15,7 +15,7 @@ from random import Random
 import numpy as np
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13.6, 190., 5.2
 tilt = radians(pitch)
@@ -26,7 +26,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts
 from city_plots import Plots
 from civic import archivolt, lathe, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 los, lens = Random(1909), bd.Lens()
 MGŁA = (12.,0.,104.,.5)                   # no haze up to the park, then more with the distance

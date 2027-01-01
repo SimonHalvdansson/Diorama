@@ -167,7 +167,7 @@ def build(script, site, mark, *words):
     Returns the lines that the script printed with its mark at the beginning, or what went wrong.
     """
     done = subprocess.run(['blender', '-b', '--factory-startup', '--python-exit-code', '1',
-                           '-P', 'tools/hillside.py' if site == 'alpine' else 'tools/landscapes.py', '-P', str(script),
+                           '-P', 'tools/blender_kit.py' if site == 'alpine' else 'tools/landscapes.py', '-P', str(script),
                            '--', '1150', '12', site, 'review', *map(str, words)], cwd=ROOT, capture_output=True, text=True)
     if done.returncode:
         return [f'{site} failed: '+(done.stdout[-600:]+done.stderr[-900:]).replace('\n', ' / ')]

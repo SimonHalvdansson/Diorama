@@ -16,7 +16,7 @@ import numpy as np
 from city_districts import District
 from city_plots import tramway
 from country_homes import Frame, finish, haze, street_linden
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 
 pitch, distance, target = 13.637, 163.81, 3.116

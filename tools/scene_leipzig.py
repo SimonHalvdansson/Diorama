@@ -9,7 +9,7 @@ from random import Random
 from city_districts import District
 from city_kit import roof_light, roof_trim
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers
-from hillside import TreeSpan, aim_camera, foliage, key, lighting, moments
+from blender_kit import TreeSpan, aim_camera, foliage, key, lighting, moments
 
 incline=11.6
 distance=252.2

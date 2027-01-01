@@ -16,7 +16,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, target = 13.,3.2
 lean = radians(pitch)
@@ -27,7 +27,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_pantiles, city_parts, city_paving
 from city_plots import Plots
 from civic import arch, lathe, polygon, rings, strollers, tricolour
-from hillside import Batch, TreeSpan, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments
 
 wurf, linse = Random(1385), bd.Lens()
 

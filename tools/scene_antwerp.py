@@ -13,7 +13,7 @@ from city_districts import District
 from city_kit import city_paving, leaves
 from city_plots import Plots
 from civic import lathe, rings, frieze, arch, archivolt, polygon, strollers, saloon, tricolour, tyre_offset
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 distance,pitch,focus = 236.314,13.,5.1
 aim_camera(xyz(0,-distance*cos(radians(pitch)),focus+distance*sin(radians(pitch))),

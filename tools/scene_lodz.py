@@ -5,7 +5,7 @@ from random import Random
 from city_districts import District
 from civic import lathe
 from country_homes import Frame, finish, haze, leaf, street_linden
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 
 pitch, distance, target = 15.417, 183.64, 3.071

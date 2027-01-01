@@ -16,7 +16,7 @@ import numpy as np
 
 from civic import tricolour
 from country_homes import Frame, finish
-from hillside import aim_camera, camera, color, focus, foliage, key, mesh, moments, sunrise, sunset
+from blender_kit import aim_camera, camera, color, focus, foliage, key, mesh, moments, sunrise, sunset
 
 pitch, target = 13.5, 2.9
 angle = radians(pitch)

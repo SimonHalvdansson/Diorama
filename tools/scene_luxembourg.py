@@ -13,7 +13,7 @@ from random import Random
 import numpy as np
 from mathutils import Vector
 
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments
 
 plongee, recul = radians(15.), 190.
 aim_camera(xyz(0.,-recul*cos(plongee),3.6+recul*sin(plongee)),15.,480.)

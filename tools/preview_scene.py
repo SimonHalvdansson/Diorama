@@ -531,7 +531,7 @@ def daylight(sc, site, local, eye, cosine, sine, focal, bias):
     """
     import bpy
     from mathutils import Matrix
-    from hillside import back, frames, sky_plan
+    from blender_kit import back, frames, sky_plan
     sun = sc.objects.get('Afterglow')
     if not sun or not sky_plan:
         return
@@ -621,7 +621,7 @@ def in_blender():
     import bpy
     from mathutils import Matrix, Vector
     import model_layers
-    from hillside import C, S, focus, frames, pitch, sc, xyz
+    from blender_kit import C, S, focus, frames, pitch, sc, xyz
     from render_memory import patiently, turn
     opts = options(sys.argv[sys.argv.index('--')+1:][-1].split('\x1f'))
     totals = {}
@@ -784,7 +784,7 @@ def launch(argv):
     if entry is None:
         sys.exit(f'Unknown scene {opts.site}. Add viewer/drafts/{opts.site}.json first.')
     OUT.mkdir(parents=True, exist_ok=True)
-    generator = 'hillside.py' if opts.site == 'alpine' else 'landscapes.py'
+    generator = 'blender_kit.py' if opts.site == 'alpine' else 'landscapes.py'
     command = ['blender', '-b', '--factory-startup', '--python-exit-code', '1', '-P', 'tools/'+generator,
                '-P', 'tools/preview_scene.py', '--', str(opts.height), str(opts.samples)]
     command.append(opts.site)

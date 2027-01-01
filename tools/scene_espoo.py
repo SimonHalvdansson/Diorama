@@ -10,7 +10,7 @@ from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers
 from country_homes import Frame, finish
 from city_districts import District, ridge
 from city_plots import Plots
-from hillside import aim_camera, foliage, key, moments
+from blender_kit import aim_camera, foliage, key, moments
 
 pitch = 13.817
 distance = 1.496*focus

@@ -19,7 +19,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 11., 190., 3.76
 tilt = radians(pitch)
@@ -30,7 +30,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_pantiles
 from city_plots import Plots
 from civic import archivolt, frieze, lathe, polygon, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 K, EJE = .11, radians(15.)                    # the cathedral is drawn in metres, u from the west front to the east
 CATEDRAL = (-6.75,4.7,.4)                        # the middle of the west front

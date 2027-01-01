@@ -12,7 +12,7 @@ from random import Random
 from city_kit import city_parts
 from civic import frieze, lathe, polygon, rings
 from country_homes import Frame, finish, haze, leaf
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 
 pitch, distance, target = 16.81, 203., 4.157

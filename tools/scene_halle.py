@@ -12,7 +12,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 14., 205., 3.7
 tilt = radians(pitch)
@@ -22,7 +22,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, archivolt, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, color, foliage, sunrise, sunset
+from blender_kit import TreeSpan, color, foliage, sunrise, sunset
 
 NEAR, LEVEL, WASSER = 16.5, 1.25, -.75    # where the far town begins, its ground, and the river
 MITTE, QUER = (.2,-9.8), -.767            # the main arch of the bridge, and its bearing towards Kröllwitz

@@ -18,7 +18,7 @@ from common import build, explain, word
 
 def in_blender():
     from mathutils import Matrix
-    from hillside import C, S, sc
+    from blender_kit import C, S, sc
     graph, camera = bpy.context.evaluated_depsgraph_get(), sc.camera
     turn = camera.matrix_world.to_3x3()
     sc.render.resolution_x, sc.render.resolution_y = 2304, 2438

@@ -15,7 +15,7 @@ from city_districts import District,ridge
 from city_kit import city_bond, city_paving
 from city_plots import Plots,fit_plot
 from civic import arch,archivolt,lathe,frieze,polygon,rings,strollers,saloon,tyre_offset
-from hillside import Batch,TreeSpan,aim_camera,color,foliage
+from blender_kit import Batch,TreeSpan,aim_camera,color,foliage
 
 distance,pitch,focus=241.663,11.317,2.793
 aim_camera(xyz(0,-distance*cos(radians(pitch)),focus+distance*sin(radians(pitch))),

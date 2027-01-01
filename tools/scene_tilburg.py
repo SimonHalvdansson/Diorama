@@ -7,7 +7,7 @@ and the drift sands of Loon. Drawn without photographs: the white steel, the hei
 from math import atan2, cos, exp, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 11.5, 200., 3.2
 tilt = radians(pitch)
@@ -16,7 +16,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 
 import backdrop as bd  # reads the camera above
 from civic import lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 lot, peil = Random(1923), -.55            # the harbour was dug in 1923. The water lies this far below the quay
 lens = bd.Lens()

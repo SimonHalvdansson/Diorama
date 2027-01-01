@@ -9,7 +9,7 @@ from colorsys import hsv_to_rgb
 from math import atan2, cos, exp, hypot, log, pi, radians, sin, tau
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 16.5, 220., 4.
 tilt = radians(pitch)
@@ -20,7 +20,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_pantiles
 from city_plots import Plots
 from civic import arch, frieze, lathe, polygon, rings, strollers
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 plots, lens = Plots(), bd.Lens()
 

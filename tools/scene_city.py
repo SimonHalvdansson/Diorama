@@ -6,7 +6,7 @@ the view has no bearing. The evening sun stands on the right.
 """
 
 from math import degrees, radians
-from hillside import aim_camera, color, foliage
+from blender_kit import aim_camera, color, foliage
 from country_homes import Frame, finish, leafy_crown
 from random import Random
 

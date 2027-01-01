@@ -11,7 +11,7 @@ from random import Random
 
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 15.5, 222., 4.7
 tilt = radians(pitch)
@@ -21,7 +21,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import lathe, rings, saloon, strollers, tyre_offset
-from hillside import TreeSpan, color, foliage, key, lighting, moments
+from blender_kit import TreeSpan, color, foliage, key, lighting, moments
 
 plots = Plots()
 M = 1/6.9                      # one real metre

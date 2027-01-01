@@ -10,7 +10,7 @@ from random import Random
 from city_kit import city_parts
 from civic import rings
 from country_homes import Frame, finish
-from hillside import aim_camera, color, foliage, key, moments, sun, sunset, summit
+from blender_kit import aim_camera, color, foliage, key, moments, sun, sunset, summit
 
 
 # Hold the house at the same scale on both lenses. Turn the building around

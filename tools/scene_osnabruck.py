@@ -12,7 +12,7 @@ One metre is about 5.5 m at the cathedral, 7 m in the market and 4.5 m in the la
 from math import atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 neigung, ziel = 20., 4.2
 kipp = radians(neigung)
@@ -23,7 +23,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_paving, city_parts
 from city_plots import Plots
 from civic import archivolt, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import Batch, TreeSpan, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments
 
 plots, los = Plots(), Random(1648)
 KIRCHE = radians(22.)                     # the churches point east, 22 degrees left of the line of sight

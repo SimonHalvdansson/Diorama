@@ -22,7 +22,7 @@ import numpy as np
 from city_kit import city_bond, city_pantiles
 from civic import tricolour
 from country_homes import Frame, finish, leaf
-from hillside import aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
 
 inclina, mira = 11.5, 5.6
 aim_camera(xyz(0.,-focus*cos(radians(inclina)),mira+focus*sin(radians(inclina))),inclina,480.)

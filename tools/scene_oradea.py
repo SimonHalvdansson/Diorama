@@ -18,7 +18,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target, ochi = 10.4, 190., 3.45, 1.
 tilt = radians(pitch)
@@ -27,7 +27,7 @@ sc['orbit_target'] = tuple(xyz(ochi,0.,target))
 
 import backdrop as bd  # reads the camera above
 from civic import lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 OS = .12                    # the quay against the picture plane
 SUS, JOS = -.9, -1.45       # the river above and below the weir, the streets are at 0

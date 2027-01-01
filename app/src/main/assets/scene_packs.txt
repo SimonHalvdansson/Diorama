@@ -93,4 +93,3 @@ hr_zagreb zagreb split ljubljana
 gr_athens athens piraeus patras
 gr_thessaloniki thessaloniki larissa volos
 gr_heraklion heraklion rhodes
-games relay sluice prismbay orchidline sporefall fenlight emberport coldvault

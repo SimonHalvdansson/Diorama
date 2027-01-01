@@ -16,7 +16,7 @@ from random import Random
 from city_districts import District, ridge
 from city_plots import fit_plot
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import Batch, TreeSpan, aim_camera, color, foliage, material
+from blender_kit import Batch, TreeSpan, aim_camera, color, foliage, material
 from country_homes import haze
 
 distance,pitch,focus=263.472,11.836,7.276

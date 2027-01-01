@@ -10,7 +10,7 @@ from functools import lru_cache
 from math import atan2, copysign, cos, hypot, pi, radians, sin, sqrt, tan
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target, seite = 14., 210., 5.3, .8
 tilt = radians(pitch)
@@ -20,7 +20,7 @@ sc['orbit_target'] = tuple(xyz(seite,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 NEAR, LEVEL, WASSER = 14., 1.15, -.84   # where the far town begins, its ground, and the river
 MAUER, BREITE = 4.4, 13.8               # from the quay to the Fürstenwall, and across the river

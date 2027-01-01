@@ -13,7 +13,7 @@ import numpy as np
 
 import backdrop as bd
 from civic import frieze, lathe, polygon, rings, tricolour
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments
 
 m = .168                                                # one metre around the landmark
 pitch, sight, target = radians(10.), 1.5*focus, 8.2

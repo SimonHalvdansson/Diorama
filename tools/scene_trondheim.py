@@ -11,7 +11,7 @@ the roofs of Midtbyen, the villas of Byåsen and Gråkallen above them.
 from math import hypot, radians
 from random import Random
 from civic import lathe
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 incline = 10.35
 distance = 244.0

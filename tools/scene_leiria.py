@@ -19,7 +19,7 @@ from random import Random
 import bmesh
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 DESCE, ALVO = 15.,5.5
 _a = radians(DESCE)
@@ -30,7 +30,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from city_plots import Plots
 from civic import lathe, polygon, rings, saloon, tricolour, tyre_offset
-from hillside import Batch, TreeSpan, color, foliage, key, moments, sunrise, sunset
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments, sunrise, sunset
 
 sorte, lente = Random(1318), bd.Lens()
 

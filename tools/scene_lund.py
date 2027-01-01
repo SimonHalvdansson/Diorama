@@ -13,7 +13,7 @@ from math import ceil, hypot, radians, tan
 from random import Random
 from city_districts import District
 from civic import lathe, rings
-from hillside import aim_camera, foliage, key, moments
+from blender_kit import aim_camera, foliage, key, moments
 
 angle = 11.2
 sight = radians(angle)

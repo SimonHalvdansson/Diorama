@@ -18,7 +18,7 @@ import numpy as np
 
 from city_kit import city_bond, city_parts
 from civic import archivolt, frieze, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import Batch, TreeSpan, aim_camera, color, focus, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, focus, foliage, key, moments
 
 vue, mire = radians(14.), 4.3
 aim_camera(xyz(0.,-focus*cos(vue),mire+focus*sin(vue)),14.,480.)

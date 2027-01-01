@@ -4,7 +4,7 @@ Between 22 and 30 December 2026 Flux grew from 111 to 347 scenes, and most of th
 
 What stands elsewhere:
 
-* The rules that came out of this work: [drawing.md](drawing.md). File formats and both renderers: [`tools/HILLSIDE.md`](../../tools/HILLSIDE.md).
+* The rules that came out of this work: [drawing.md](drawing.md). File formats and both renderers: [`tools/RENDERING.md`](../../tools/RENDERING.md).
 * Open work and known flaws of single scenes: [README.md](README.md).
 * What was moved, enlarged or invented in one scene: the docstring of `tools/scene_ID.py`, and "Liberties and open points" in its section of [cities.md](cities.md).
 * Facts with sources: [research](research/README.md). Directions for each city: [cities.md](cities.md).
@@ -48,7 +48,7 @@ In addition to the 24 new bakes, Berlin has a higher landscape frame to fit the 
 
 On the last tab, `darkgap` picks out the field boundaries at the biogas farm and behind the cooling towers. The rows of hedges are part of the painting. There are still small differences between the two renderers, especially the heather on the near cliff of the oil scene and the colour of fine ironwork and foliage. Compare both at the same crop before treating a colour difference as a hole.
 
-With the same 29 scenes installed, the scene folders went from 248.44 to 223.92 MB, plus 28.22 MB for the 636 city previews. Two fresh release APKs measured 281.06 and 256.44 MB. These are decimal sizes on disk. The optional cities saved another 6.44 MB across the packs. The method and encoder settings are in [HILLSIDE.md](../../tools/HILLSIDE.md). Bake new images from Cycles, keep their original dimensions and use the optional lossless pass last.
+With the same 29 scenes installed, the scene folders went from 248.44 to 223.92 MB, plus 28.22 MB for the 636 city previews. Two fresh release APKs measured 281.06 and 256.44 MB. These are decimal sizes on disk. The optional cities saved another 6.44 MB across the packs. The method and encoder settings are in [RENDERING.md](../../tools/RENDERING.md). Bake new images from Cycles, keep their original dimensions and use the optional lossless pass last.
 
 To review these changes on a phone without Play, include the 11 affected packs in a debug build. This makes a 73-scene APK. Run a normal `assembleDebug` afterwards to return to the base set.
 

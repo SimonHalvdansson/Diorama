@@ -180,12 +180,12 @@ class BriefTests(unittest.TestCase):
 class CityDetailsTests(unittest.TestCase):
     def test_infill_uses_local_coordinates_and_stays_below_the_grade(self):
         import city_details
-        hillside = Mock()
-        hillside.xyz.side_effect = lambda *args: args
-        with patch.dict(sys.modules, hillside=hillside):
+        blender_kit = Mock()
+        blender_kit.xyz.side_effect = lambda *args: args
+        with patch.dict(sys.modules, blender_kit=blender_kit):
             city_details.ground_patch('Paving', (-1, 1), (0, 4), lambda u, v: 3+v,
                                       place=lambda u, v: (v, -u), cells=(2, 4), below=.1)
-        vertex = hillside.grid_mesh.call_args.args[3]
+        vertex = blender_kit.grid_mesh.call_args.args[3]
         self.assertEqual(vertex(0, 0), (0, 1, 2.9))
         self.assertEqual(vertex(2, 4), (4, -1, 6.9))
 

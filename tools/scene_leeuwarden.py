@@ -17,7 +17,7 @@ from mathutils.geometry import delaunay_2d_cdt, tessellate_polygon
 
 from city_kit import city_bond, city_pantiles, city_parts
 from country_homes import Frame as Assen, _box, _parts, finish, leaf
-from hillside import aim_camera, color, focus, key, lamp, lighting, moments
+from blender_kit import aim_camera, color, focus, key, lamp, lighting, moments
 
 helling, doel = 13., 4.5
 aim_camera(xyz(0.,-focus*cos(radians(helling)),doel+focus*sin(radians(helling))),helling,480.)

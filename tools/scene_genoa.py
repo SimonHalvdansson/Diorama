@@ -12,7 +12,7 @@ from random import Random
 from city_districts import District
 from city_plots import fit_plot
 from civic import arch, archivolt, frieze, lathe, polygon, strollers
-from hillside import TreeSpan, aim_camera, color, foliage, key, lighting, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, lighting, moments
 from mathutils.bvhtree import BVHTree
 
 incline=10.25

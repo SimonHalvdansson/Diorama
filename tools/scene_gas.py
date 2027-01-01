@@ -7,7 +7,7 @@ on the left, over the valley of the Guadalfeo.
 from random import Random
 from math import hypot, radians
 from country_homes import Frame, finish
-from hillside import aim_camera, color, foliage, key, moments, solar_position
+from blender_kit import aim_camera, color, foliage, key, moments, solar_position
 
 wide = 'wide' in args
 distance, centre, target = (178.,.33,4.05) if wide else (218.,.84,3.72)
@@ -972,7 +972,7 @@ import numpy as np
 import backdrop as bd
 from city_kit import city_parts
 from civic import lathe, rings
-from hillside import C, S
+from blender_kit import C, S
 from mathutils.bvhtree import BVHTree
 
 group('12  •  Peñón')

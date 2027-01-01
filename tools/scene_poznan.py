@@ -13,7 +13,7 @@ from mathutils import Vector
 from civic import arch, archivolt, frieze, polygon, lathe, strollers
 from city_districts import District
 from city_plots import Plots, prune
-from hillside import TreeSpan, aim_camera
+from blender_kit import TreeSpan, aim_camera
 
 distance,pitch,focus = 272.417,10.9,6.5
 aim_camera(xyz(0,-distance*cos(radians(pitch)),focus+distance*sin(radians(pitch))),

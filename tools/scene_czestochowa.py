@@ -14,7 +14,7 @@ from random import Random
 
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 16.5, 205., 6.2
 tilt = radians(pitch)
@@ -25,7 +25,7 @@ eye = 0., -distance*cos(tilt)
 import backdrop as bd  # reads the camera above
 from city_plots import Plots, tramway
 from civic import lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 los, plots = Random(1382), Plots()
 aleje, blisko = radians(10.), 10.           # turn of the avenue, and the depth where the ground starts to fall away

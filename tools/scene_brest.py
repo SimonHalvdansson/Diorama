@@ -19,7 +19,7 @@ import country_homes
 from civic import tricolour
 from city_kit import city_paving, city_parts
 from country_homes import Frame
-from hillside import aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
 
 pente, cible = 13., 2.3
 aim_camera(xyz(0.,-focus*cos(radians(pente)),cible+focus*sin(radians(pente))),pente,480.)

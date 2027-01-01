@@ -15,7 +15,7 @@ the lawns by the wall and the nests on most towers are invented.
 from math import atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 18., focus, 5.6
 tilt = radians(pitch)
@@ -27,7 +27,7 @@ import numpy as np
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 plots = Plots()
 azar = Random(1547)

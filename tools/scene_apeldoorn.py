@@ -22,7 +22,7 @@ import numpy as np
 from city_kit import city_material
 from civic import lathe, strollers, tricolour
 from country_homes import Frame, finish
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments, sunset as sky_side
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments, sunset as sky_side
 
 pitch, richt = 17.5, 1.9
 helling = radians(pitch)

@@ -4,7 +4,7 @@ Borgo San Giuliano lies on the right, on the northern side of the old channel. T
 from math import atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage
 
 pitch, mira = 10.7, 1.8
 slope = radians(pitch)

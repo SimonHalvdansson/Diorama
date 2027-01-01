@@ -3,7 +3,7 @@ from math import atan2, cos, exp, hypot, pi, radians, sin, sqrt
 from random import Random
 
 from country_homes import Frame, finish, haze, leaf
-from hillside import aim_camera, color, focus, foliage, key, moments
+from blender_kit import aim_camera, color, focus, foliage, key, moments
 
 
 pitch, distance, target = 11.417, 211.473, 2.887

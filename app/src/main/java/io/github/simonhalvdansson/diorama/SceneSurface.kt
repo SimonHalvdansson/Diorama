@@ -46,14 +46,14 @@ class SceneSurface internal constructor(
     private class EglFailure(code: Int) : IllegalStateException("EGL error 0x${code.toString(16)}")
     private val main = Handler(android.os.Looper.getMainLooper())
     private val detached = java.util.concurrent.CountDownLatch(1)
-    private val thread = HandlerThread("Hillside").apply { start() }
+    private val thread = HandlerThread("Diorama").apply { start() }
     private val queue = Handler(thread.looper)
     @Volatile private var closing = false
     private var display = EGL_NO_DISPLAY
     private var eglContext = EGL_NO_CONTEXT
     private var window = EGL_NO_SURFACE
     private var scene: SceneRenderer? = null
-    private var light: HillsideLight? = null
+    private var light: SceneLight? = null
     private var angle = 0f
     private var orientation = Offset.Zero
     private var projection = SceneCrop()
@@ -74,7 +74,7 @@ class SceneSurface internal constructor(
     private var seconds = 0f
 
     fun update(
-        newLight: HillsideLight, newAngle: Float, crop: SceneCrop, motion: Offset,
+        newLight: SceneLight, newAngle: Float, crop: SceneCrop, motion: Offset,
         w: Int, h: Int, active: Boolean, animate: Boolean,
     ) {
         queue.post {
@@ -215,7 +215,7 @@ class SceneSurface internal constructor(
         if (software) resizeBuffer()
         if (surface is android.view.Surface) firstPainting()
         return if (model) ModelRenderer(context.applicationContext, landscape, wide, reduced)
-               else HillsideScene(context.applicationContext, landscape, wide, reduced)
+               else PaintingRenderer(context.applicationContext, landscape, wide, reduced)
     }
 
     // Follow the active display's vsync, including adaptive refresh changes.
@@ -264,7 +264,7 @@ class SceneSurface internal constructor(
         }
     }
 
-    private fun draw(renderer: SceneRenderer, sun: HillsideLight): Boolean {
+    private fun draw(renderer: SceneRenderer, sun: SceneLight): Boolean {
         requireEgl(eglQuerySurface(display, window, EGL_WIDTH, dimensions, 0))
         requireEgl(eglQuerySurface(display, window, EGL_HEIGHT, dimensions, 1))
         if (dimensions[0] == 0 || dimensions[1] == 0) return false
@@ -288,7 +288,7 @@ class SceneSurface internal constructor(
             return
         }
         failed = true
-        Log.e("Hillside", "Live scene unavailable, using fallback", failure)
+        Log.e("Diorama", "Live scene unavailable, using fallback", failure)
         main.post { if (!closing) onFailure(this) }
     }
 

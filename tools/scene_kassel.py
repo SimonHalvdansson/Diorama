@@ -19,7 +19,7 @@ import numpy as np
 from city_kit import city_material
 from civic import lathe, saloon, strollers, tricolour
 from country_homes import Frame, finish
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments
 
 incline, aim = 15.5, 5.
 slope = radians(incline)

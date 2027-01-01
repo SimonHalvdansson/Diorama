@@ -10,7 +10,7 @@ from random import Random
 from mathutils import Vector, noise
 
 from country_homes import Frame, finish
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 pitch, distance, target = 9.8, 205., 5.9
 eye = radians(pitch)

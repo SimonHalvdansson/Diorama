@@ -15,7 +15,7 @@ from random import Random
 import bmesh
 import numpy as np
 
-from hillside import aim_camera, focus
+from blender_kit import aim_camera, focus
 
 pitch, target = 14.8, 5.1
 tilt = radians(pitch)
@@ -24,7 +24,7 @@ sc['orbit_target'] = tuple(xyz(0.,2.,target))
 
 import backdrop as bd  # reads the camera above
 from civic import lathe, strollers
-from hillside import Batch, TreeSpan, color, foliage
+from blender_kit import Batch, TreeSpan, color, foliage
 
 
 class Romagna(bd.City):

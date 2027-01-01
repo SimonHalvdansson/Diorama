@@ -7,7 +7,7 @@ geometry works in Blender, the studio and the two mobile renderers.
 from math import atan2, cos, exp, floor, pi, radians, sin, sqrt
 from random import Random
 from mathutils import Vector
-from hillside import (aim_camera, color, foliage, focus, grid_mesh, group, key,
+from blender_kit import (aim_camera, color, foliage, focus, grid_mesh, group, key,
                       lamp, material, mesh, moments, sc, surface, TreeSpan, xyz)
 
 

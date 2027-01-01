@@ -9,7 +9,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 21.5, focus, 2.2
 tilt = radians(pitch)
@@ -19,7 +19,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, color, foliage, key, moments, sunrise
+from blender_kit import TreeSpan, color, foliage, key, moments, sunrise
 
 plots = Plots()
 los = Random(1230)

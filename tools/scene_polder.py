@@ -1,7 +1,7 @@
 """A floating timber home in a Dutch reed bed. Run through landscapes.py."""
 from math import radians
 from country_homes import Frame, finish
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 
 # Keep the same eye and the entire pond in both camera variants. The long axis

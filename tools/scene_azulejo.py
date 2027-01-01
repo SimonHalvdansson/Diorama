@@ -2,7 +2,7 @@
 from bisect import bisect_right
 from math import ceil, tan
 from random import Random
-from hillside import color, key, moments
+from blender_kit import color, key, moments
 from country_homes import (Frame, bough, broadleaf, camera, chimney, finish, flower_cluster,
                            haze, hip_roof, laying_course, leaf, leafy_crown,
                            pot, sward, wall, window)

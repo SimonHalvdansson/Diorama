@@ -10,7 +10,7 @@ import numpy as np
 
 from country_homes import Frame, finish, haze
 from city_kit import city_paving
-from hillside import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
 
 pitch, target = 13., 2.4
 angle = radians(pitch)

@@ -38,7 +38,7 @@ def export_camera(exe, key, wide, from_scripts):
         command.extend([source,'-P',here/'export.py'])
     else:
         # Fresh checkouts already carry the light bakes, so rebuild only the geometry.
-        generator = 'hillside.py' if key=='alpine' else 'landscapes.py'
+        generator = 'blender_kit.py' if key=='alpine' else 'landscapes.py'
         command.extend(['--factory-startup','-P',root/'tools'/generator,'-P',here/'export.py',
                         '--','1536' if wide else '2600','27',key,'review'])
         if wide: command.append('wide')

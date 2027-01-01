@@ -5,7 +5,7 @@ town with the Westertoren on the left and the Oude Kerk on the right, Central St
 head of the Damrak, the IJ and the polders of Waterland.
 """
 
-from hillside import aim_camera, bevel, color, foliage
+from blender_kit import aim_camera, bevel, color, foliage
 
 # High enough to look over the gables, and still through the vault to the three
 # glowing cellar doors. The clock and the waterline fit together above the chart.

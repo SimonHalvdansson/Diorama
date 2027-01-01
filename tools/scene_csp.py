@@ -1,6 +1,6 @@
 """Andalusian concentrating solar tower. Built in the landscapes.py namespace."""
 from math import radians
-from hillside import color, key, moments, palettes, pitch, foliage, focus, lift, aim_camera
+from blender_kit import color, key, moments, palettes, pitch, foliage, focus, lift, aim_camera
 
 east = xyz(1,0,0)
 north = xyz(0,1,0)

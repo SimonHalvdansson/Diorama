@@ -13,7 +13,7 @@ from random import Random
 import numpy as np
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 10.5, 200., 1.2
 tilt = radians(pitch)
@@ -24,7 +24,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts
 from civic import arch, archivolt, lathe, polygon, rings, saloon, strollers, tricolour
 from dutch_gables import gabled_roof
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 lot, lens = Random(1936), bd.Lens()
 WAAL, KADE, DEK, KRUIN, PLATEAU = -1.2, -.5, .85, 5.9, 1.6      # water, Waalkade, roadway, crown of the arch and Valkhof

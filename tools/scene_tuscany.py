@@ -1,6 +1,6 @@
 """A farm in the Val d'Orcia, with a shaded loggia and a terraced olive grove."""
 from random import Random
-from hillside import color, key, moments
+from blender_kit import color, key, moments
 from country_homes import (Frame, arch_stones, bough, camera, chimney,
                            cypress, finish, haze, hip_roof, lane,
                            laying_course, leaf, leafy_crown, pantiles,

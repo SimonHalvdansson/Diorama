@@ -12,7 +12,7 @@ Floreasca with its lake and towers stands on the left, under the far line of the
 """
 from math import atan2, hypot, radians, sqrt, tau
 from random import Random
-from hillside import Batch, TreeSpan, aim_camera, foliage
+from blender_kit import Batch, TreeSpan, aim_camera, foliage
 from city_districts import District
 from city_kit import city_bond, city_paving
 from city_plots import Plots

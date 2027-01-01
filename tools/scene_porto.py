@@ -2,7 +2,7 @@
 from math import atan2, cos, exp, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage
 
 pitch, mira = 10.4, 6.3
 slope = radians(pitch)

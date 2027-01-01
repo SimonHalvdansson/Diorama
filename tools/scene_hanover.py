@@ -10,7 +10,7 @@ from random import Random
 from city_kit import city_bond, city_paving
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, strollers
-from hillside import aim_camera, color
+from blender_kit import aim_camera, color
 
 distance, pitch, focus = 253.687,10.,4.386
 aim_camera(xyz(0,-distance*cos(radians(pitch)),focus+distance*sin(radians(pitch))),
@@ -450,7 +450,7 @@ grid_mesh('Inlet',150,206,ripple,'Fjord')
 
 
 group('17  •  Maschpark')
-from hillside import Batch, foliage
+from blender_kit import Batch, foliage
 from mathutils import Vector
 surface('Leineweg','dec791',.779,texture=('ae9267',(3.624,3.515,4),.021))
 surface('Rasen','8aa239',.850,texture=('536438',(6.4,4.719,2.99),.018))
@@ -966,7 +966,7 @@ group('20  •  Am Wasser')
 # The old willows reach down and almost touch the lake. Clumps at
 # different distances are kept apart so the hanging strands can overlap.
 import numpy as np
-from hillside import TreeSpan
+from blender_kit import TreeSpan
 
 
 def visible(quads,ray):

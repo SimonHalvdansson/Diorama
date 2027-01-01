@@ -4,7 +4,7 @@ How to draw a new landscape for Flux, or improve one that exists. No knowledge o
 
 Read these too:
 
-* [`tools/HILLSIDE.md`](../../tools/HILLSIDE.md): art direction, cameras, file formats and both renderers. It wins where this guide differs from it, and the code wins over both.
+* [`tools/RENDERING.md`](../../tools/RENDERING.md): art direction, cameras, file formats and both renderers. It wins where this guide differs from it, and the code wins over both.
 * [`cities.md`](cities.md): directions for each city. [`research/`](research/README.md): facts with sources for 184 cities.
 * [`log.md`](log.md): what was tried, measured and repaired, with reasons.
 * [`viewer/README.md`](../../viewer/README.md): the studio, which shows every scene, the bake queue and the 3D models.
@@ -155,7 +155,7 @@ Building blocks for the near layers:
 | `civic.py` | `strollers` (people), `saloon` (cars), `rings`, `lathe`, `arch`, `frieze`, `ribbed_roof`, `palm_stem`, `tricolour` |
 | `city_plots.py` | `Plots` keeps houses, trees and furniture apart, `fit_plot` fits a turned house into its plot, `tramway` lays rails, paving and wire along one path |
 | `country_homes.py` | Detailed country houses, pantiles, planters, broadleaf trees, cypresses, lanes |
-| `hillside.py`, `landscapes.py` | Camera, sky, suns, materials, meshes, water, `TreeSpan`. Shared by all scenes. |
+| `blender_kit.py`, `landscapes.py` | Camera, sky, suns, materials, meshes, water, `TreeSpan`. Shared by all scenes. |
 
 ## The backdrop kit
 
@@ -261,12 +261,12 @@ Water needs the same answer in four places: the name of the material in the scen
 * Let it run on below the bank by more than one cell of its mesh (.8 m in Ulm). Otherwise bare spots appear along the edge.
 * Let a bank or quay wall reach well below the surface everywhere, also where the river sinks with the plain. Otherwise one looks underneath it on the outer tabs.
 * A far sea can be `bd.water(...)`, which is painted. A far river of the scene should be live water, with a hazy copy of the material.
-* The reflection of the sun follows `hillside.sunset` and `hillside.sunrise`. Never tie it to a number. `bd.water(glitter=)` does it by itself.
+* The reflection of the sun follows `blender_kit.sunset` and `blender_kit.sunrise`. Never tie it to a number. `bd.water(glitter=)` does it by itself.
 * Ice is no water: leave out the flag.
 
 ## Light
 
-**Side of the sun.** The evening sun belongs in the west. If the camera looks anywhere between 90 and 270°, `sun_x` is positive (right), otherwise negative (left). At dawn the sun stands mirrored. Countryside scenes keep both suns on the side given in `hillside.py`.
+**Side of the sun.** The evening sun belongs in the west. If the camera looks anywhere between 90 and 270°, `sun_x` is positive (right), otherwise negative (left). At dawn the sun stands mirrored. Countryside scenes keep both suns on the side given in `blender_kit.py`.
 
 **Place of the disc.** On the phone it stands in open sky below the time card, at `v` .314 or lower, clear of towers, flags, trees and hills. If the skyline is too high for that, it goes into the gap between price and time, at .236 to .263. `|sun_x|` lies between 1.5 and 8.6. `--check` prints a `SUN` line for evening and dawn and suggests free values. A covered dawn sun is only a remark.
 
@@ -280,7 +280,7 @@ Water needs the same answer in four places: the name of the material in the scen
 * Boats lie in the water, with the hull a little below the surface. They have a waterline, a deck, windows that glow at night, a lamp or two and people. A moving boat has a wake. A moored one has a line to a post, a ring or a buoy. Examples: `wakes()` in `scene_heraklion.py`, `schip()` in `scene_haarlemmermeer.py`, `yacht()` in `scene_kiel.py`.
 * Use the boats, colours, piers and mooring posts of this place, not a generic marina.
 * Put boats of clearly different size on a loose diagonal that leads to the landmark: one large, two or three middle ones, several small ones. They point in different directions, stand in no row and grow towards the viewer.
-* Trams, cars and trains stand still, so they must look parked or at a stop. London and Berlin have a separate moving vehicle, see `HILLSIDE.md`.
+* Trams, cars and trains stand still, so they must look parked or at a stop. London and Berlin have a separate moving vehicle, see `RENDERING.md`.
 * Check each vehicle and each long foundation at both ends: a rigid body on a curved or sloping street floats at one of them.
 
 ## Limits
@@ -387,12 +387,12 @@ Take a preview of each light with `--tag=-before` first and compare against it. 
 They work like the cities, with these differences:
 
 * Portrait and landscape are two compositions: 21.009 × 44.7 m and 34.56 × 30.72 m. Check both, `--wide` shows landscape. Wind, oil, coal, gas, biogas, solar, csp and geothermal have a model for each, the others share one.
-* Plain ridges (`Valley 0` to `Valley 4`) come from `foothills()` in `hillside.py`. Hide the ones you replace from your own script and draw better ones under names that start with `Valley • `. The sun stands just above the ridge line, so keep the horizon at about the same height there.
+* Plain ridges (`Valley 0` to `Valley 4`) come from `foothills()` in `blender_kit.py`. Hide the ones you replace from your own script and draw better ones under names that start with `Valley • `. The sun stands just above the ridge line, so keep the horizon at about the same height there.
 * Leaves, grass and bushes are a layer of their own. Use the names and materials the scene already has.
 * Turning and drifting parts come from tables (`turbines.csv`) and from names such as `Wind • …`. Do not add any. Far turbines are still, small and painted.
 * The sky card stands at a fixed multiple of the orbit distance: polder 1.54, solar 1.08, oil 1.195, loch 1.49, hydrogen 1.56, wind 1.46, hydro 1.42, beacon 1.34, wave 3.75, offshore 4.9, the others 1.85. In the gas scene it stands at `d` = 37. Put distant things into objects with a `DISTANT` name.
 * Not more than ten extra real lights. Keep the sky calm enough for the price.
-* `hillside.py` draws the alpine scene itself and then runs `scene_alpine.py`.
+* `blender_kit.py` draws the alpine scene itself and then runs `scene_alpine.py`.
 
 Subjects for the distance of each of them are in [`cities.md`](cities.md#countryside-and-energy-scenes).
 

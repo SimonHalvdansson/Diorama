@@ -5,7 +5,7 @@ One unit is about seven metres. The palace front runs along p and the boulevard 
 from math import atan2, cos, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 16., 170., 4.8
 tilt = radians(pitch)
@@ -15,7 +15,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots, tramway
 from civic import frieze, lathe, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, foliage, key, moments
+from blender_kit import TreeSpan, foliage, key, moments
 
 look, plots = Random(1906), Plots()
 turn = .17                                  # the front looks a little to the right, into the evening sun

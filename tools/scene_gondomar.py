@@ -16,7 +16,7 @@ from random import Random
 import numpy as np
 from mathutils import Vector
 
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments
 
 tilt, reach = radians(15.), 200.
 aim_camera(xyz(-.5,-reach*cos(tilt),2.+reach*sin(tilt)),15.,480.)

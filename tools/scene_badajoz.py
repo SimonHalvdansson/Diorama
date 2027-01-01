@@ -10,7 +10,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 caida, MIRA = radians(10.), 3.6
 aim_camera(xyz(0.,-focus*cos(caida),MIRA+focus*sin(caida)),10.,480.)
@@ -20,7 +20,7 @@ import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from city_plots import Plots
 from civic import arch, lathe, polygon, rings, saloon, strollers, tyre_offset
-from hillside import TreeSpan, color, foliage, key, moments, sunrise, sunset
+from blender_kit import TreeSpan, color, foliage, key, moments, sunrise, sunset
 
 lente = bd.Lens()
 AGUA, HORIZONTE = -1.75, .443                       # the level of the river, and the row of the frame where the town ends

@@ -13,7 +13,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 12.4, 200., 4.6
 tilt = radians(pitch)
@@ -22,7 +22,7 @@ sc['orbit_target'] = tuple(xyz(0.,4.,3.72))
 
 import backdrop as bd  # reads the camera above
 from civic import lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import Batch, TreeSpan, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments
 
 hasard = Random(1211)            # the year of the first stone
 

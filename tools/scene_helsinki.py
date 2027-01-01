@@ -10,7 +10,7 @@ from city_kit import city_parts
 from city_plots import tramway
 from civic import frieze, lathe, rings
 from country_homes import Frame, finish, haze, street_linden
-from hillside import aim_camera, color, foliage, key, lamp, mesh, moments, sc
+from blender_kit import aim_camera, color, foliage, key, lamp, mesh, moments, sc
 
 
 pitch, distance, target = 16., 194.2, 3.4

@@ -18,7 +18,7 @@ import numpy as np
 
 from city_districts import District
 from civic import archivolt, frieze, lathe, ribbed_roof, rings, strollers, tricolour
-from hillside import Batch, TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, foliage, key, moments
 
 distance, pitch, focus = 243.08, 7.654, 6.431
 aim_camera(xyz(0,-distance*cos(radians(pitch)),focus+distance*sin(radians(pitch))),pitch,394.151)

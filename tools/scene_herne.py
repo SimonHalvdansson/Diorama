@@ -9,7 +9,7 @@ from bisect import bisect
 from math import atan2, cos, hypot, pi, radians, sin, sqrt, tau
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13.2, 190., 4.3
 tilt = radians(pitch)
@@ -19,7 +19,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, frieze, lathe, polygon, rings
-from hillside import Batch, TreeSpan, color, foliage, key, moments
+from blender_kit import Batch, TreeSpan, color, foliage, key, moments
 
 hand = Random(1484)
 garten = Random(1935)

@@ -6,7 +6,7 @@ from city_kit import city_bond, city_parts, city_paving
 from city_plots import Plots
 from civic import tricolour
 from country_homes import Frame, finish
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 
 pitch, distance, target = 13.6, 218., 5.62

@@ -11,7 +11,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 10., 200., 2.95
 tilt = radians(pitch)
@@ -20,7 +20,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 
 import backdrop as bd  # reads the camera above
 from civic import arch, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 OŚ = .22                    # the river wall against the picture plane
 WODA, BULWAR = -1., -.36    # the water and the boulevard below the streets of the town

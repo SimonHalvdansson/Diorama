@@ -44,12 +44,16 @@ def generate(items):
         if name not in ('Energy', 'Cities'):
             code.append('        Scene.'+item['id'].upper()+' -> SceneGroup.'+name.replace(' ', ''))
     code += ['        else -> if (isCity) SceneGroup.Cities else SceneGroup.Energy', '    }']
-    code += ['', 'val Scene.galleryNote: String?', '    get() = when (this) {']
-    for item in items:
-        if item.get('gallery') and item.get('description'):
+    notes = [item for item in items if item.get('gallery') and item.get('description')]
+    code += ['', 'val Scene.galleryNote: String?']
+    if notes:
+        code.append('    get() = when (this) {')
+        for item in notes:
             note = json.dumps(item['description'], ensure_ascii=False).replace('$', r'\$')
             code.append('        Scene.'+item['id'].upper()+' -> '+note)
-    code += ['        else -> null', '    }']
+        code += ['        else -> null', '    }']
+    else:
+        code.append('    get() = null')
     return '\n'.join(code)+'\n', '\n'.join(titles)+'\n'
 
 

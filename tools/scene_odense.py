@@ -11,7 +11,7 @@ from random import Random
 from city_kit import city_pantiles, city_paving
 from city_plots import Plots
 from country_homes import Frame, finish, haze
-from hillside import aim_camera, color, focus, foliage, key, moments
+from blender_kit import aim_camera, color, focus, foliage, key, moments
 
 pitch, target = 15.5, 2.
 angle = radians(pitch)

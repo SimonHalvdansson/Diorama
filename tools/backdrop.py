@@ -44,7 +44,7 @@ from mathutils import Matrix, Vector
 from city_kit import city_material, city_parts
 from city_plots import Plots
 from civic import frieze, lathe, polygon, rings
-from hillside import (C, S, camera, color, coverage, focus, key, lamp, lighting,
+from blender_kit import (C, S, camera, color, coverage, focus, key, lamp, lighting,
                       mesh, moments, palettes, sunrise, sunset, surface, xyz)
 
 # Scattered light along the line of sight. Cool against a warm sky, so that every

@@ -16,7 +16,7 @@ import numpy as np
 from city_kit import city_pantiles
 from city_plots import Plots
 from civic import lathe, polygon, rings, saloon, strollers, tricolour, tyre_offset
-from hillside import TreeSpan, aim_camera, color, focus, foliage, lamp, leaves, mesh, surface, xyz
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage, lamp, leaves, mesh, surface, xyz
 
 pitch, target = 13., 3.6
 aim_camera(xyz(0,-focus*cos(radians(pitch)),target+focus*sin(radians(pitch))),pitch,480.)

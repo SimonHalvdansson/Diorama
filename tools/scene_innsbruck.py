@@ -15,7 +15,7 @@ import numpy as np
 
 import backdrop as bd
 from civic import lathe, rings, saloon, tricolour, tyre_offset
-from hillside import TreeSpan, aim_camera, color, foliage, key, lighting, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, lighting, moments
 
 neigung, ferne = radians(12.5), 190.
 aim_camera(xyz(0,-ferne*cos(neigung),2.32+ferne*sin(neigung)),12.5,480)

@@ -13,7 +13,7 @@ from math import atan2, hypot, radians
 from random import Random
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers, tricolour
 from city_districts import District
-from hillside import TreeSpan, aim_camera, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, foliage, key, moments
 
 pitch = 13.5
 distance = focus*1.4

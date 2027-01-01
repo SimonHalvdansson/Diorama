@@ -6,7 +6,7 @@ Ommeland with ditches, canals, church mounds and turbines, up to a strip of the 
 from math import atan2, cos, exp, hypot, log, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13., 230., 3.4
 tilt = radians(pitch)
@@ -16,7 +16,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from civic import lathe, polygon, rings, strollers
 from dutch_gables import gabled_roof, gevel, spiegel
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 paint, water_level = Random(1994), -.7
 

@@ -5,7 +5,7 @@ axis. Left and right of it the Viennese streets follow their own bearings.
 """
 from random import Random
 from math import atan, hypot, log, tau
-from hillside import TreeSpan, aim_camera, camera
+from blender_kit import TreeSpan, aim_camera, camera
 from city_districts import District
 from city_kit import roof_light
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers

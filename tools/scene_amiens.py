@@ -16,7 +16,7 @@ import numpy as np
 from mathutils import Vector
 from mathutils.geometry import delaunay_2d_cdt
 
-from hillside import Batch, TreeSpan, aim_camera, color, focus, foliage, key, moments
+from blender_kit import Batch, TreeSpan, aim_camera, color, focus, foliage, key, moments
 
 pente, cible = 16., 4.7
 angle = radians(pente)

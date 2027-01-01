@@ -1,7 +1,7 @@
 """Lighthouse and skerries. Built with the shared helpers in landscapes.py."""
 from math import radians
 from country_homes import Frame, finish
-from hillside import aim_camera, bevel, color, key, moments, palettes
+from blender_kit import aim_camera, bevel, color, key, moments, palettes
 
 # The mastheads, lantern and near end of the wooden landing all sit in
 # the gap between price and chart. Leave space between the tower and sails.

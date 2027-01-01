@@ -8,7 +8,7 @@ import bpy
 import backdrop as bd
 from city_kit import city_parts
 from civic import lathe, rings
-from hillside import aim_camera, color, key, lift, moments, pitch, solar_position
+from blender_kit import aim_camera, color, key, lift, moments, pitch, solar_position
 from model_layers import oil_water_marks
 
 wide = 'wide' in args

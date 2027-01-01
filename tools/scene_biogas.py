@@ -1,7 +1,7 @@
 """A farm-scale biogas works in the German hill country, run by landscapes.py."""
 from math import radians
 from country_homes import Frame, finish
-from hillside import aim_camera, color, key, moments, foliage
+from blender_kit import aim_camera, color, key, moments, foliage
 
 wide = 'wide' in args
 # Open up the pasture around the tanks and see across both lids to the farm.

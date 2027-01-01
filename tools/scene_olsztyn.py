@@ -16,7 +16,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 13., 190., 4.8
 tilt = radians(pitch)
@@ -25,7 +25,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 
 import backdrop as bd  # reads the camera above
 from civic import archivolt, lathe, polygon, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 OŚ = .17                        # the railway against the picture plane
 GÓRNA, DOLNA = -.22, -.74       # the river above and below the weir, the meadows by the viaducts are at 0

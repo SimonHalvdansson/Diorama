@@ -5,7 +5,7 @@ between tiled roofs to the square, and behind the church the city runs up the sl
 from math import acos, atan2, cos, exp, hypot, log, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 14., 210., 4.6
 tilt = radians(pitch)
@@ -15,7 +15,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers, tyre_offset
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 plots = Plots()
 zar = Random(1902)

@@ -11,7 +11,7 @@ from city_districts import District
 from city_kit import city_parts
 from civic import frieze, lathe, polygon
 from country_homes import Frame, _parts, finish, haze, leaf
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 pitch, distance, target = 14.213, 233.913, 5.104
 angle = radians(pitch)

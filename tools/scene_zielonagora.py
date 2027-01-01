@@ -15,7 +15,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage, key, moments
 
 MIRA, POCHYL = 5.6, radians(14.)
 aim_camera(xyz(0.,-focus*cos(POCHYL),MIRA+focus*sin(POCHYL)),14.,480.)

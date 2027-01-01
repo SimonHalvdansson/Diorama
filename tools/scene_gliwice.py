@@ -17,7 +17,7 @@ from random import Random
 import numpy as np
 from mathutils import Vector
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 12.5, 190., 4.9
 tilt = radians(pitch)
@@ -27,7 +27,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts
 from civic import lathe, rings, saloon, strollers
-from hillside import TreeSpan, color, foliage, key, moments
+from blender_kit import TreeSpan, color, foliage, key, moments
 
 los, lens = Random(1935), bd.Lens()
 MGŁA = (16.,0.,100.,.44)                  # no haze up to the houses of the station, then more with the distance

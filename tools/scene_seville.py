@@ -14,7 +14,7 @@ from mathutils.noise import noise
 from random import Random
 import numpy as np
 from civic import arch, archivolt, frieze, lathe, palm_stem, polygon, rings, strollers, tricolour
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments
 
 incline=13.2
 distance=254

@@ -13,7 +13,7 @@ import numpy as np
 
 from civic import tricolour
 from country_homes import Frame, finish, leaf
-from hillside import aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, lamp, moments, sunrise, sunset
 
 pitch, target = 14., 4.
 angle = radians(pitch)

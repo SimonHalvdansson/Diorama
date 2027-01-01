@@ -15,7 +15,7 @@ from city_details import ground_patch
 from city_kit import city_bond, city_parts, city_paving
 from civic import tricolour
 from country_homes import Frame, finish, haze, leaf
-from hillside import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
+from blender_kit import aim_camera, color, focus, foliage, key, moments, sunrise, sunset
 
 pitch, target = 14., 4.5
 angle = radians(pitch)

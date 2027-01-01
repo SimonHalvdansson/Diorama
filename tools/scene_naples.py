@@ -16,7 +16,7 @@ from mathutils import noise
 from city_kit import city_parts
 from civic import frieze, lathe, polygon
 from country_homes import Frame, finish, haze, leaf
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 
 pitch, distance, target = 15.89, 186.9, 1.881

@@ -15,7 +15,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import TreeSpan, aim_camera, color, focus, foliage, key, mats, moments
+from blender_kit import TreeSpan, aim_camera, color, focus, foliage, key, mats, moments
 
 CÉL, DŐLÉS = 4.6, radians(14.5)
 aim_camera(xyz(0.,-focus*cos(DŐLÉS),CÉL+focus*sin(DŐLÉS)),14.5,480.)

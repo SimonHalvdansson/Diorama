@@ -10,7 +10,7 @@ from random import Random
 
 from city_districts import District
 from country_homes import Frame, finish, haze, leaf
-from hillside import aim_camera, color, foliage, key, moments
+from blender_kit import aim_camera, color, foliage, key, moments
 
 pitch, distance, target = 12.761, 198.471, 3.893
 angle = radians(pitch)

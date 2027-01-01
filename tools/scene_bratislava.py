@@ -22,7 +22,7 @@ from random import Random
 from civic import arch, archivolt, frieze, lathe, polygon, ribbed_roof, rings, saloon, strollers, tricolour, tyre_offset
 from city_districts import District
 from city_plots import Plots, fit_plot
-from hillside import Batch, TreeSpan, aim_camera, foliage
+from blender_kit import Batch, TreeSpan, aim_camera, foliage
 
 dist, angle, focus = 240.55,6.929,3.49
 aim_camera(xyz(0,-dist*cos(radians(angle)),focus+dist*sin(radians(angle))),

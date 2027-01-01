@@ -16,7 +16,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import TreeSpan, aim_camera, color, foliage, key, lighting, moments, sunrise, sunset
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, lighting, moments, sunrise, sunset
 
 kipp, ZIEL = radians(12.5), 4.2
 aim_camera(xyz(0,-focus*cos(kipp),ZIEL+focus*sin(kipp)),12.5,480)

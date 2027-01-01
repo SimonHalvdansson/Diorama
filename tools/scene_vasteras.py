@@ -15,7 +15,7 @@ from random import Random
 
 import numpy as np
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, target = 13.6, 5.1
 lean = radians(pitch)
@@ -25,7 +25,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_kit import city_bond, city_pantiles, city_parts, city_paving
 from civic import lathe, rings, strollers
-from hillside import TreeSpan, color, foliage, key, moments, sunrise, sunset
+from blender_kit import TreeSpan, color, foliage, key, moments, sunrise, sunset
 
 dice, lens = Random(1917), bd.Lens()
 VERK, VRID = (1.6,3.4), -.22                        # the power plant: the middle of its tall block and its turn to the left

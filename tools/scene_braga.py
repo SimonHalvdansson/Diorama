@@ -13,7 +13,7 @@ west to east and shows its front. The street from the gate past the Sé runs on 
 from math import atan2, cos, exp, hypot, pi, radians, sin, sqrt
 from random import Random
 
-from hillside import aim_camera
+from blender_kit import aim_camera
 
 pitch, distance, target = 17.5, 224., 4.6
 tilt = radians(pitch)
@@ -23,7 +23,7 @@ sc['orbit_target'] = tuple(xyz(0.,0.,target))
 import backdrop as bd  # reads the camera above
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, rings, saloon, strollers, tricolour
-from hillside import TreeSpan, color, foliage
+from blender_kit import TreeSpan, color, foliage
 
 plots, sorte = Plots(), Random(1093)
 lens = bd.Lens()

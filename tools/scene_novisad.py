@@ -12,7 +12,7 @@ import numpy as np
 from city_districts import District, ridge
 from city_plots import Plots
 from civic import arch, archivolt, frieze, lathe, polygon, ribbed_roof, rings, saloon, strollers, tyre_offset
-from hillside import TreeSpan, aim_camera, color, foliage, key, moments
+from blender_kit import TreeSpan, aim_camera, color, foliage, key, moments
 
 distance, pitch, focus = 231.14, 8.613, 4.443
 aim_camera(xyz(0,-distance*cos(radians(pitch)),focus+distance*sin(radians(pitch))),
