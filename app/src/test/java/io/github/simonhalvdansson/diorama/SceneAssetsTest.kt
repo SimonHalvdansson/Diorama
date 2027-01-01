@@ -2288,18 +2288,12 @@ class SceneAssetsTest {
                     assertEquals(assets.resolve(scene.lightPath(false, exposure)), image)
                     continue
                 }
-                val header = image.inputStream().use { it.readNBytes(1024) }
-                assertEquals(image.path, "ftypavif", header.decodeToString(4, 12))
-                // The primary item's spatial extents are big-endian in the AVIF container.
-                val meta = ByteBuffer.wrap(header)
-                val ispe = (0..header.size - 16).first { meta.getInt(it) == 0x69737065 }
                 val expected = when {
                     scene.isCity -> 2304 to 2438
                     wide -> 1728 to 1536
                     else -> 1222 to 2600
                 }
-                assertEquals(image.path, expected.first, meta.getInt(ispe + 8))
-                assertEquals(image.path, expected.second, meta.getInt(ispe + 12))
+                assertEquals(image.path, expected, image.avifDimensions())
                 if (coverage == null) continue
                 val file = folder.resolve("wind_${exposure.file}.webp")
                 val restored = file.inputStream().use { foregroundWebP(it, coverage) }

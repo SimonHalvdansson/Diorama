@@ -2,10 +2,15 @@ package io.github.simonhalvdansson.diorama
 
 import android.animation.ValueAnimator
 import android.app.Activity
+import android.database.ContentObserver
 import android.hardware.Sensor
 import android.hardware.SensorEvent
 import android.hardware.SensorEventListener
 import android.hardware.SensorManager
+import android.os.Build
+import android.os.Handler
+import android.os.Looper
+import android.provider.Settings
 import android.view.Surface
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -30,14 +35,31 @@ class SceneTilt(private val enabled: Boolean = true) {
         if (!enabled) return
         // One listener for the sensor, renderer and sky. This runs only while
         // resumed, including on devices without a gravity sensor.
-        val changes = ValueAnimator.DurationScaleChangeListener { motionEnabled = it > 0f }
-        ValueAnimator.registerDurationScaleChangeListener(changes)
+        val stopWatching = observeAnimationScale(activity)
         try {
             motionEnabled = ValueAnimator.areAnimatorsEnabled()
             snapshotFlow { motionEnabled }.collectLatest { if (it) trackGravity(activity) }
         } finally {
-            ValueAnimator.unregisterDurationScaleChangeListener(changes)
+            stopWatching()
         }
+    }
+
+    private fun observeAnimationScale(activity: Activity): () -> Unit {
+        if (Build.VERSION.SDK_INT >= 33) {
+            val changes = ValueAnimator.DurationScaleChangeListener { motionEnabled = it > 0f }
+            ValueAnimator.registerDurationScaleChangeListener(changes)
+            return { ValueAnimator.unregisterDurationScaleChangeListener(changes) }
+        }
+        // Android 12 has the same system setting but no ValueAnimator listener.
+        val resolver = activity.contentResolver
+        val key = Settings.Global.ANIMATOR_DURATION_SCALE
+        val changes = object : ContentObserver(Handler(Looper.getMainLooper())) {
+            override fun onChange(selfChange: Boolean) {
+                motionEnabled = Settings.Global.getFloat(resolver, key, 1f) > 0f
+            }
+        }
+        resolver.registerContentObserver(Settings.Global.getUriFor(key), false, changes)
+        return { resolver.unregisterContentObserver(changes) }
     }
 
     private suspend fun trackGravity(activity: Activity) {

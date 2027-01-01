@@ -325,12 +325,7 @@ class ModelRendererTest {
             }
             for (exposure in Exposure.entries) {
                 val file = folder.resolve(exposure.file + ".avif")
-                val header = file.inputStream().use { it.readNBytes(1024) }
-                assertEquals(file.path, "ftypavif", header.decodeToString(4, 12))
-                val meta = ByteBuffer.wrap(header)
-                val ispe = (0..header.size - 16).first { meta.getInt(it) == 0x69737065 }
-                assertEquals(file.path, model.width, meta.getInt(ispe + 8))
-                assertEquals(file.path, model.height, meta.getInt(ispe + 12))
+                assertEquals(file.path, model.width to model.height, file.avifDimensions())
             }
         }
         val packaged = assets.paths().filter { it.substringBeforeLast('/').endsWith("/live") }.toSet()

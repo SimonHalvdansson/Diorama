@@ -9,7 +9,8 @@ if (rootDir != projectDir.parentFile) {
 android {
     namespace 'io.github.simonhalvdansson.diorama'
     compileSdk { version = release(37) { minorApiLevel = 1 } }
-    defaultConfig { minSdk 34 }
+    // The paintings, model textures and previews use native 8-bit AVIF decoding.
+    defaultConfig { minSdk 31 }
     buildFeatures { compose true }
     testOptions.unitTests.all {
         inputs.files(fileTree('src/main/assets'),

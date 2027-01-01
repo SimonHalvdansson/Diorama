@@ -3,7 +3,6 @@ package io.github.simonhalvdansson.diorama
 import com.google.android.play.core.assetpacks.model.AssetPackErrorCode
 import io.github.simonhalvdansson.diorama.AppearancePreferences.Scene
 import java.io.File
-import java.nio.ByteBuffer
 import org.junit.Assert.*
 import org.junit.Test
 
@@ -66,12 +65,9 @@ class ScenePacksTest {
         assertEquals(expected, previews.list().orEmpty().toSortedSet())
         for (name in expected) {
             val file = previews.resolve(name)
-            val header = file.inputStream().use { it.readNBytes(1024) }
-            assertEquals(name, "ftypavif", header.decodeToString(4, 12))
-            val meta = ByteBuffer.wrap(header)
-            val ispe = (0..header.size - 16).first { meta.getInt(it) == 0x69737065 }
+            val (width, height) = file.avifDimensions()
             // The same section of the picture as the painting, 2304 by 2438.
-            assertEquals(name, 2304f / 2438, meta.getInt(ispe + 8).toFloat() / meta.getInt(ispe + 12), .002f)
+            assertEquals(name, 2304f / 2438, width.toFloat() / height, .002f)
             assertTrue("$name has ${file.length()} bytes", file.length() in 5_000..150_000)
         }
     }
